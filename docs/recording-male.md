@@ -30,8 +30,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `521770a434` | comment tu t'appelles? | ko-MÃ tü ta-PÈL? | ¿cómo te llamas? |  |
 | `62ac75192d` | enchanté | ã-shã-TÉ | mucho gusto, encantado |  |
 | `2714fe4c8b` | enchantée |  | example in the note for: mucho gusto, encantado |  |
-| `ab0c3d405d` | bienvenu! | biẽ-vö-NÜ! | ¡{>bienvenido/bienvenida}! (to a man) |  |
-| `e4947540d5` | bienvenue! | biẽ-vö-NÜ! | ¡{>bienvenido/bienvenida}! (to a woman) |  |
+| `ab0c3d405d` | bienvenu! | biẽ-vö-NÜ! | ¡bienvenido! (to a man) |  |
+| `e4947540d5` | bienvenue! | biẽ-vö-NÜ! | ¡bienvenida! (to a woman) |  |
 | `c52892095b` | au revoir | o rö-VUAR | adiós |  |
 | `1b6c28ebfa` | à plus tard | a plü tar | hasta luego |  |
 | `47c4ae75d0` | salut! ça va? | sa-LÜ! sa va? | conversation: ¡Hola! ¿Qué tal? |  |
@@ -40,7 +40,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `48509f97ca` | je m'appelle… | zhö ma-PÈL… | conversation: Me llamo… (di tu nombre) |  |
 | `7e9ccc19da` | enchanté! tu viens d'où? | ã-shã-TÉ! tü viẽ du? | conversation: ¡Mucho gusto! ¿De dónde eres? |  |
 | `5426598d20` | je viens du Mexique. c'est ma première fois en France. | zhö viẽ dü mèk-SIK. sé ma prö-MIÈR fua ã frãs. | conversation: Soy de México. Es mi primera vez en Francia. |  |
-| `7ccac76039` | vraiment? bienvenue! | vrè-MÃ? biẽ-vö-NÜ! | conversation: ¿De verdad? ¡{>Bienvenido/Bienvenida}! |  |
+| `7ccac76039` | vraiment? bienvenue! | vrè-MÃ? biẽ-vö-NÜ! | conversation: ¿De verdad? ¡Bienvenida! |  |
 | `9092025ee6` | merci! enchanté. | mèr-SI! ã-shã-TÉ. | conversation: ¡Gracias! Mucho gusto. |  |
 | `06d251dece` | salut, à plus tard! | sa-LÜ, a plü tar! | conversation: ¡Chao, hasta luego! |  |
 | `94a9255076` | salut! | sa-LÜ! | conversation: ¡Chao! |  |
@@ -217,9 +217,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fa7b875b0c` | carte |  | example in the note for: el menú, por favor |  |
 | `252a25667d` | menu |  | example in the note for: el menú, por favor |  |
 | `704ba58c71` | qu'est-ce que vous me conseillez? | kès kö vu mö kõ-sè-IÉ? | ¿qué me recomienda? (a usted) |  |
-| `4831671dbe` | je suis végétarien | zhö süi vé-zhé-ta-RIẼ | soy {vegetariano/vegetariana} |  |
-| `24f1a2a2a6` | je suis allergique aux noix | zhö süi za-lèr-ZHIK o nua | soy {alérgico/alérgica} a las nueces |  |
-| `767b7ec727` | aux noix | o nua | part of: soy {alérgico/alérgica} a las nueces |  |
+| `4831671dbe` | je suis végétarien | zhö süi vé-zhé-ta-RIẼ | soy vegetariano |  |
+| `24f1a2a2a6` | je suis allergique aux noix | zhö süi za-lèr-ZHIK o nua | soy alérgico a las nueces |  |
+| `767b7ec727` | aux noix | o nua | part of: soy alérgico a las nueces |  |
 | `ce23321b7d` | un steak-frites | ẽ stèk-FRIT | un bistec con papas fritas |  |
 | `6a3344ff6e` | un verre de vin rouge | ẽ vèr dö vẽ ruzh | una copa de vino tinto |  |
 | `55327c73fd` | vin rouge | vẽ ruzh | part of: una copa de vino tinto |  |
@@ -227,12 +227,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3acf993870` | une baguette, s'il vous plaît | ün ba-GUÈT, sil vu PLÈ | una baguette, por favor |  |
 | `14bc824809` | bon appétit | bo na-pé-TI | buen provecho |  |
 | `78d8a1e773` | c'est délicieux | sé dé-li-SIÖ | está delicioso |  |
-| `4bfcf07737` | je n'ai plus faim | zhö nè plü fẽ | estoy {lleno/llena} |  |
-| `561c1bc202` | plein |  | example in the note for: estoy {lleno/llena} |  |
+| `4bfcf07737` | je n'ai plus faim | zhö nè plü fẽ | estoy lleno |  |
+| `561c1bc202` | plein |  | example in the note for: estoy lleno |  |
 | `8d77fbfae8` | qu'est-ce que tu prends? | kès kö tü prã? | conversation: ¿Qué vas a tomar? |  |
 | `912e603200` | je ne sais pas. tu connais un bon plat ici? | zhö nö sè pa. tü ko-NÈ ẽ bõ pla i-SI? | conversation: No sé. ¿Conoces un buen plato aquí? |  |
 | `8bdfc8322a` | le steak-frites est très bon. | lö stèk-FRIT è trè bõ. | conversation: El bistec con papas fritas es muy bueno. |  |
-| `1ce2d0e4ff` | je suis végétarien. | zhö süi vé-zhé-ta-RIẼ. | conversation: Soy {vegetariano/vegetariana}. |  |
+| `1ce2d0e4ff` | je suis végétarien. | zhö süi vé-zhé-ta-RIẼ. | conversation: Soy vegetariano. |  |
 | `961349fe8e` | alors le plateau de fromages! | a-LOR lö pla-TO dö fro-MAZH! | conversation: ¡Entonces la tabla de quesos! |  |
 | `3608738929` | parfait. et un verre de vin rouge. | par-FÈ. é ẽ vèr dö vẽ ruzh. | conversation: Perfecto. Y una copa de vino tinto. |  |
 | `369a1df413` | bon appétit! | bo na-pé-TI! | conversation: ¡Buen provecho! |  |
@@ -273,14 +273,14 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `56ed97296d` | c'est loin? | sé luẽ? | ¿está lejos? |  |
 | `920e54427c` | c'est tout près | sé tu prè | está muy cerca |  |
 | `6fbd52d0c1` | dix minutes à pied | di mi-NÜT a pié | diez minutos a pie |  |
-| `f060560921` | je suis perdu | zhö süi pèr-DÜ | estoy {perdido/perdida} |  |
+| `f060560921` | je suis perdu | zhö süi pèr-DÜ | estoy perdido |  |
 | `b0e1b07c3b` | sur la place | sür la plas | en la plaza |  |
 | `292f6c6f07` | vous pouvez me montrer sur le plan? | vu pu-VÉ mö mõ-TRÉ sür lö plã? | ¿puede mostrarme en el mapa? (a usted) |  |
 | `93e687fb16` | sur le plan? | sür lö plã? | part of: ¿puede mostrarme en el mapa? (a usted) |  |
 | `836e7eb2f8` | excusez-moi, où est la gare? | èk-skü-zé-MUA, u è la gar? | conversation: Disculpe, ¿dónde está la estación de tren? |  |
 | `4da6f4581e` | tout droit, et après, à gauche. | tu drua, é a-PRÈ, a gosh. | conversation: Todo derecho, y después a la izquierda. |  |
 | `8ef6abc10d` | non, c'est tout près. dix minutes à pied. | nõ, sé tu prè. di mi-NÜT a pié. | conversation: No, está muy cerca. Diez minutos a pie. |  |
-| `861f82e2ae` | vous pouvez me montrer sur le plan? je suis perdu. | vu pu-VÉ mö mõ-TRÉ sür lö plã? zhö süi pèr-DÜ. | conversation: ¿Puede mostrarme en el mapa? Estoy {perdido/perdida}. |  |
+| `861f82e2ae` | vous pouvez me montrer sur le plan? je suis perdu. | vu pu-VÉ mö mõ-TRÉ sür lö plã? zhö süi pèr-DÜ. | conversation: ¿Puede mostrarme en el mapa? Estoy perdido. |  |
 | `e785a55bd0` | bien sûr. nous sommes ici, et la gare est là. | biẽ sür. nu som zi-SI, é la gar è la. | conversation: Claro. Estamos aquí, y la estación está ahí. |  |
 
 ## Unidad 11 · Trenes y metro
@@ -356,10 +356,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Francés | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `5030c5ec39` | je suis mexicain | zhö süi mèk-si-KẼ | soy {mexicano/mexicana} |  |
-| `fd9aaad6a0` | je suis colombien |  | example in the note for: soy {mexicano/mexicana} |  |
-| `51a68519ae` | je suis argentin |  | example in the note for: soy {mexicano/mexicana} |  |
-| `ebd02018e9` | je suis espagnol |  | example in the note for: soy {mexicano/mexicana} |  |
+| `5030c5ec39` | je suis mexicain | zhö süi mèk-si-KẼ | soy mexicano |  |
+| `fd9aaad6a0` | je suis colombien |  | example in the note for: soy mexicano |  |
+| `51a68519ae` | je suis argentin |  | example in the note for: soy mexicano |  |
+| `ebd02018e9` | je suis espagnol |  | example in the note for: soy mexicano |  |
 | `b2794848c3` | tu viens d'où? | tü viẽ du? | ¿de dónde eres? |  |
 | `67ee7b0894` | je viens du Mexique | zhö viẽ dü mèk-SIK | soy de México |  |
 | `8edc31c140` | tu habites où? | tü a-BIT u? | ¿dónde vives? |  |
@@ -369,14 +369,14 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9952924aef` | qu'est-ce que tu fais dans la vie? | kès kö tü fè dã la vi? | ¿a qué te dedicas? |  |
 | `feaaee504c` | je suis étudiant | zhö süi zé-tü-DIÃ | soy estudiante |  |
 | `bf2502642b` | je travaille dans un bureau | zhö tra-VAI dã zẽ bü-RO | trabajo en una oficina |  |
-| `66a376311d` | tu es mexicain? | tü è mèk-si-KẼ? | ¿eres {>mexicano/mexicana}? (to a man) |  |
-| `ea7bf2d42a` | tu es mexicaine? | tü è mèk-si-KÈN? | ¿eres {>mexicano/mexicana}? (to a woman) |  |
+| `66a376311d` | tu es mexicain? | tü è mèk-si-KẼ? | ¿eres mexicano? (to a man) |  |
+| `ea7bf2d42a` | tu es mexicaine? | tü è mèk-si-KÈN? | ¿eres mexicana? (to a woman) |  |
 | `81b7fc398e` | tu es étudiant? | tü è zé-tü-DIÃ? | ¿eres estudiante? (to a man) |  |
 | `25e3befddb` | tu es étudiante? | tü è zé-tü-DIÃT? | ¿eres estudiante? (to a woman) |  |
-| `74a3e9f84e` | je suis marié | zhö süi ma-RIÉ | estoy {casado/casada} |  |
+| `74a3e9f84e` | je suis marié | zhö süi ma-RIÉ | estoy casado |  |
 | `6d82dcfb7a` | j'apprends le français | zha-PRÃ lö frã-SÈ | estoy aprendiendo francés |  |
 | `6b8de3fa21` | c'est ma première fois en France | sé ma prö-MIÈR fua ã frãs | es mi primera vez en Francia |  |
-| `52f97ad288` | vous êtes mexicaine? | vu zèt mèk-si-KÈN? | conversation: ¿Es usted {>mexicano/mexicana}? |  |
+| `52f97ad288` | vous êtes mexicaine? | vu zèt mèk-si-KÈN? | conversation: ¿Es usted mexicana? |  |
 | `4cb3147ece` | oui. j'habite au Mexique. et vous? | ui. zha-BIT o mèk-SIK. é vu? | conversation: Sí. Vivo en México. ¿Y usted? |  |
 | `41bf605cee` | je suis de Lyon. qu'est-ce que vous faites dans la vie? | zhö süi dö liõ. kès kö vu fèt dã la vi? | conversation: Soy de Lyon. ¿A qué se dedica? |  |
 | `3d52036834` | je travaille dans un bureau. j'apprends le français. | zhö tra-VAI dã zẽ bü-RO. zha-PRÃ lö frã-SÈ. | conversation: Trabajo en una oficina. Estoy aprendiendo francés. |  |
@@ -410,7 +410,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `539f8c8bf9` | oh, c'est génial! qui est-ce? | o, sé zhé-ÑAL! ki ès? | conversation: ¡Ay, qué genial! ¿Quién es? |  |
 | `ab217fa018` | c'est mon frère. et voilà mes parents. | sé mõ frèr. é vua-LA mé pa-RÃ. | conversation: Es mi hermano. Y aquí están mis padres. |  |
 | `0359536954` | oui, deux: un fils et une fille. et toi? | ui, dö: ẽ fis é ün fiy. é tua? | conversation: Sí, dos: un hijo y una hija. ¿Y tú? |  |
-| `9f3a064759` | pas encore. je suis marié. | pa zã-KOR. zhö süi ma-RIÉ. | conversation: Todavía no. Estoy {casado/casada}. |  |
+| `9f3a064759` | pas encore. je suis marié. | pa zã-KOR. zhö süi ma-RIÉ. | conversation: Todavía no. Estoy casado. |  |
 
 ## Unidad 16 · El tiempo libre
 
@@ -472,8 +472,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `64b6c77870` | à midi | a mi-DI | al mediodía |  |
 | `2cbcf88949` | ce matin | sö ma-TẼ | esta mañana |  |
 | `5f05d67ebf` | ce soir | sö suar | esta noche |  |
-| `cb0223af4e` | tu es prêt? | tü è prè? | ¿estás {>listo/lista}? (to a man) |  |
-| `634deee0ca` | tu es prête? | tü è prèt? | ¿estás {>listo/lista}? (to a woman) |  |
+| `cb0223af4e` | tu es prêt? | tü è prè? | ¿estás listo? (to a man) |  |
+| `634deee0ca` | tu es prête? | tü è prèt? | ¿estás lista? (to a woman) |  |
 | `6d19fc518d` | je suis en retard | zhö süi zã rö-TAR | voy tarde |  |
 | `33c5a49a1e` | on se retrouve à quelle heure? | õ sö rö-TRUV a kè LÖR? | ¿a qué hora nos vemos? |  |
 | `44ba51b1dc` | à huit heures | a üi TÖR | a las ocho |  |
@@ -508,26 +508,26 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Francés | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `ca0f165fff` | je suis fatigué | zhö süi fa-ti-GUÉ | estoy {cansado/cansada} |  |
-| `02e160003a` | tu es fatigué? | tü è fa-ti-GUÉ? | ¿estás {>cansado/cansada}? (to a man) |  |
-| `7fc4aec1e1` | tu es fatiguée? | tü è fa-ti-GUÉ? | ¿estás {>cansado/cansada}? (to a woman) |  |
-| `6961565c16` | je suis content | zhö süi kõ-TÃ | estoy {contento/contenta} |  |
-| `040f06fd77` | content |  | example in the note for: estoy {contento/contenta} |  |
-| `7975892035` | contente |  | example in the note for: estoy {contento/contenta} |  |
-| `3718051f76` | tu es content? | tü è kõ-TÃ? | ¿estás {>contento/contenta}? (to a man) |  |
-| `8bc65f7ea4` | tu es contente? | tü è kõ-TÃT? | ¿estás {>contento/contenta}? (to a woman) |  |
+| `ca0f165fff` | je suis fatigué | zhö süi fa-ti-GUÉ | estoy cansado |  |
+| `02e160003a` | tu es fatigué? | tü è fa-ti-GUÉ? | ¿estás cansado? (to a man) |  |
+| `7fc4aec1e1` | tu es fatiguée? | tü è fa-ti-GUÉ? | ¿estás cansada? (to a woman) |  |
+| `6961565c16` | je suis content | zhö süi kõ-TÃ | estoy contento |  |
+| `040f06fd77` | content |  | example in the note for: estoy contento |  |
+| `7975892035` | contente |  | example in the note for: estoy contento |  |
+| `3718051f76` | tu es content? | tü è kõ-TÃ? | ¿estás contento? (to a man) |  |
+| `8bc65f7ea4` | tu es contente? | tü è kõ-TÃT? | ¿estás contenta? (to a woman) |  |
 | `0aacc5b97b` | je suis triste | zhö süi trist | estoy triste |  |
-| `e6ad02edf9` | je suis inquiet | zhö süi zẽ-KIÈ | estoy {preocupado/preocupada} |  |
-| `4af80ca4c0` | tu es inquiet? | tü è zẽ-KIÈ? | ¿estás {>preocupado/preocupada}? (to a man) |  |
-| `a6ae5f769b` | tu es inquiète? | tü è zẽ-KIÈT? | ¿estás {>preocupado/preocupada}? (to a woman) |  |
-| `c4fb472849` | je m'ennuie | zhö mã-NÜI | estoy {aburrido/aburrida} |  |
+| `e6ad02edf9` | je suis inquiet | zhö süi zẽ-KIÈ | estoy preocupado |  |
+| `4af80ca4c0` | tu es inquiet? | tü è zẽ-KIÈ? | ¿estás preocupado? (to a man) |  |
+| `a6ae5f769b` | tu es inquiète? | tü è zẽ-KIÈT? | ¿estás preocupada? (to a woman) |  |
+| `c4fb472849` | je m'ennuie | zhö mã-NÜI | estoy aburrido |  |
 | `304585f3fa` | j'ai hâte | zhé at | ya no puedo esperar, qué ganas |  |
 | `25bdd9302f` | tout va bien? | tu va biẽ? | ¿todo bien? |  |
 | `ffce3b7f08` | qu'est-ce qui ne va pas? | kès ki nö va pa? | ¿qué pasa? ¿qué te ocurre? |  |
 | `4ebbb0f365` | ne t'inquiète pas | nö tẽ-KIÈT pa | no te preocupes |  |
 | `ad6c90eeb0` | tu me manques | tü mö mãk | te extraño |  |
 | `f82ae2d821` | tout va bien? qu'est-ce qui ne va pas? | tu va biẽ? kès ki nö va pa? | conversation: ¿Todo bien? ¿Qué te ocurre? |  |
-| `5f18f060b9` | je suis fatigué, et un peu triste. | zhö süi fa-ti-GUÉ, é ẽ pö trist. | conversation: Estoy {cansado/cansada}, y un poco triste. |  |
+| `5f18f060b9` | je suis fatigué, et un peu triste. | zhö süi fa-ti-GUÉ, é ẽ pö trist. | conversation: Estoy cansado, y un poco triste. |  |
 | `6265695bce` | ma famille me manque. | ma fa-MIY mö mãk. | conversation: Extraño a mi familia. |  |
 | `cfa74c51bf` | ne t'inquiète pas. on prend un café? | nö tẽ-KIÈT pa. õ prã tẽ ka-FÉ? | conversation: No te preocupes. ¿Tomamos un café? |  |
 | `877742ee93` | oui! merci, tu es gentille. | ui! mèr-SI, tü è zhã-TIY. | conversation: ¡Sí! Gracias, qué amable eres. |  |
@@ -544,7 +544,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a8df7fd088` | où est la pharmacie? | u è la far-ma-SI? | ¿dónde está la farmacia? |  |
 | `349741bc77` | appelez une ambulance! | a-PLÉ ün nã-bü-LÃS! | ¡llame una ambulancia! |  |
 | `89d4c1ba61` | au secours! | o sö-KUR! | ¡auxilio! |  |
-| `a1f647319c` | je suis malade | zhö süi ma-LAD | estoy {enfermo/enferma} |  |
+| `a1f647319c` | je suis malade | zhö süi ma-LAD | estoy enfermo |  |
 | `191b0eefaf` | j'ai de la fièvre | zhé dö la fièvr | tengo fiebre |  |
 | `01f670baca` | bon rétablissement! | bõ ré-ta-blis-MÃ! | ¡que te mejores! |  |
 | `ce64b6d8b7` | bonjour. je peux vous aider? | bõ-ZHUR. zhö pö vu zè-DÉ? | conversation: Buenos días. ¿Puedo ayudarle? |  |
@@ -572,7 +572,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `87cce89d54` | à bientôt! | a biẽ-TO! | ¡hasta pronto! |  |
 | `832d03066b` | salut! c'est moi. tu m'entends? | sa-LÜ! sé mua. tü mã-TÃ? | conversation: ¡Hola! Soy yo. ¿Me oyes? |  |
 | `fc4d10595a` | c'est de la part de qui? je ne t'entends pas. | sé dö la par dö ki? zhö nö tã-TÃ pa. | conversation: ¿De parte de quién? No te oigo. |  |
-| `261e5747bd` | c'est moi, ton ami! | sé mua, to na-MI! | conversation: ¡Soy yo, tu {amigo/amiga}! |  |
+| `261e5747bd` | c'est moi, ton ami! | sé mua, to na-MI! | conversation: ¡Soy yo, tu amigo! |  |
 | `61c0cf1821` | ah, pardon! je n'ai plus de batterie. je te rappelle plus tard. | a, par-DÕ! zhö nè plü dö ba-TRI. zhö tö ra-PÈL plü tar. | conversation: ¡Ah, perdón! Me quedé sin batería. Te llamo más tarde. |  |
 | `ad24da6ab6` | mieux: envoie-moi un texto sur WhatsApp. | miö: ã-vua-MUA ẽ tèk-STO sür uat-SAP. | conversation: Mejor mándame un mensaje por WhatsApp. |  |
 | `3ad7927bae` | d'accord. à bientôt! | da-KOR. a biẽ-TO! | conversation: De acuerdo. ¡Hasta pronto! |  |
@@ -872,8 +872,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `0375f4ce79` | j'aime ça, mais c'est cher | zhèm sa, mè sé shèr | me gusta, pero es caro |  |
 | `4f728e8f7e` | mais |  | example in the note for: me gusta, pero es caro |  |
 | `6a8437dd00` | plus |  | example in the note for: me gusta, pero es caro |  |
-| `75625f6571` | je reste à la maison parce que je suis fatigué | zhö rèst a la mè-ZÕ pars kö zhö süi fa-ti-GUÉ | me quedo en casa porque estoy {cansado/cansada} |  |
-| `5e6da56007` | parce que je suis fatigué | pars kö zhö süi fa-ti-GUÉ | part of: me quedo en casa porque estoy {cansado/cansada} |  |
+| `75625f6571` | je reste à la maison parce que je suis fatigué | zhö rèst a la mè-ZÕ pars kö zhö süi fa-ti-GUÉ | me quedo en casa porque estoy cansado |  |
+| `5e6da56007` | parce que je suis fatigué | pars kö zhö süi fa-ti-GUÉ | part of: me quedo en casa porque estoy cansado |  |
 | `0b860b1e3e` | s'il pleut, je reste à la maison | sil plö, zhö rèst a la mè-ZÕ | si llueve, me quedo en casa |  |
 | `5cfb7afe17` | je reste à la maison | zhö rèst a la mè-ZÕ | part of: si llueve, me quedo en casa |  |
 | `ec19ec8e9d` | donc | dõk | así que, por lo tanto |  |
@@ -884,8 +884,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f1ec924003` | plutôt | plü-TO | más bien |  |
 | `781ccdd2e1` | alors | a-LOR | entonces, bueno |  |
 | `25b104d760` | on va se promener? | õ va sö prom-NÉ? | conversation: ¿Vamos a pasear? |  |
-| `62cf1f39f2` | il pleut, et je suis fatigué. je reste à la maison. | il plö, é zhö süi fa-ti-GUÉ. zhö rèst a la mè-ZÕ. | conversation: Está lloviendo, y estoy {cansado/cansada}. Me quedo en casa. |  |
-| `617fc38f3c` | moi aussi, je suis fatigué. mais on va au café? | mua o-SI, zhö süi fa-ti-GUÉ. mè õ va o ka-FÉ? | conversation: Yo también estoy {cansado/cansada}. ¿Pero vamos al café? |  |
+| `62cf1f39f2` | il pleut, et je suis fatigué. je reste à la maison. | il plö, é zhö süi fa-ti-GUÉ. zhö rèst a la mè-ZÕ. | conversation: Está lloviendo, y estoy cansado. Me quedo en casa. |  |
+| `617fc38f3c` | moi aussi, je suis fatigué. mais on va au café? | mua o-SI, zhö süi fa-ti-GUÉ. mè õ va o ka-FÉ? | conversation: Yo también estoy cansado. ¿Pero vamos al café? |  |
 | `c3d5201336` | s'il pleut, je ne sors pas. donc, non! | sil plö, zhö nö sor pa. dõk, nõ! | conversation: Si llueve, no salgo. Así que ¡no! |  |
 | `7961e333ca` | bon, alors je viens chez toi! | bõ, a-LOR zhö viẽ shè tua! | conversation: Bueno, ¡entonces voy a tu casa! |  |
 
