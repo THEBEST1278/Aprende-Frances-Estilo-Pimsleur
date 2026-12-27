@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 769 recorded so far.
+For a woman: these are the forms a woman says. 0 of 802 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -969,3 +969,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `22390ad11c` | Paris | pa-RI | example for r: París |  |
 | `cb00b3bdc9` | hôtel | o-TÈL | name of h (letter) |  |
 | `8c577c0b70` | travail | tra-VAI | example for ill: trabajo |  |
+
+## Short texts
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `a2eb2f8958` | ouvert | tu-VÈR | Letreros en la calle: Abierto |  |
+| `7d20d89aae` | fermé aujourd'hui | fèr-MÉ o-zhur-DÜI | Letreros en la calle: Cerrado hoy |  |
+| `092ec58085` | sortie | sor-TI | Letreros en la calle: Salida |  |
+| `33493e49f8` | toilettes | tua-LÈT | Letreros en la calle: Baño |  |
+| `ef21f1b60d` | pharmacie | far-ma-SI | Letreros en la calle: Farmacia |  |
+| `2a051ea546` | bonjour! je m'appelle Claire. | bõ-ZHUR! zhö ma-PÈL klèr. | Claire se presenta: ¡Hola! Me llamo Claire. |  |
+| `4fcf2bb283` | j'habite à Paris. | zha-BIT a pa-RI. | Claire se presenta: Vivo en París. |  |
+| `229aced006` | j'ai trente ans, et je suis professeure. | zhé trã TÃ, é zhö süi pro-fè-SÖR. | Claire se presenta: Tengo treinta años y soy maestra. |  |
+| `30aa90d11e` | je suis mariée, et j'ai deux enfants. | zhö süi ma-RIÉ, é zhé dö zã-FÃ. | Claire se presenta: Estoy casada y tengo dos hijos. |  |
+| `06b1ce224c` | j'aime la musique. | zhèm la mü-ZIK. | Claire se presenta: Me gusta la música. |  |
+| `88cdc0f9df` | va au marché, s'il te plaît. | va o mar-SHÉ, sil tö PLÈ. | La lista de compras: Por favor, ve al mercado. |  |
+| `475d171d67` | on a besoin de pain, de lait et d'œufs. | õ a bö-ZUẼ dö pẽ, dö lè é dö. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `128a8150b9` | et un kilo de tomates. | é ẽ ki-LO dö to-MAT. | La lista de compras: Y un kilo de tomates. |  |
+| `739af8c7ba` | n'achète pas de poisson: c'est trop cher. | na-SHÈT pa dö pua-SÕ: sé tro shèr. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `9bbc5ca719` | merci! à ce soir. | mèr-SI! a sö suar. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `c589fd46e7` | salut! je suis à Lyon maintenant. | sa-LÜ! zhö süi a liõ mẽt-NÃ. | Un mensaje desde Lyon: ¡Hola! Ahora estoy en Lyon. |  |
+| `29cebcbca9` | c'est ma première fois ici, et c'est très beau. | sé ma prö-MIÈR fua i-SI, é sé trè bo. | Un mensaje desde Lyon: Es mi primera vez aquí, y es muy bonito. |  |
+| `dbd874c0a4` | hier, je suis allée au musée. | ièr, zhö süi za-LÉ o mü-ZÉ. | Un mensaje desde Lyon: Ayer fui al museo. |  |
+| `3c0ad27835` | la cuisine est très bonne, et ce n'est pas cher. | la küi-ZIN è trè bun, é sö nè pa shèr. | Un mensaje desde Lyon: La comida es muy buena y no es cara. |  |
+| `7b5cf88a2f` | demain il pleuvra, donc je reste à l'hôtel. | dö-MẼ il plö-VRA, dõk zhö rèst a lo-TÈL. | Un mensaje desde Lyon: Mañana va a llover, así que me quedo en el hotel. |  |
+| `68a7921ddb` | tu me manques! | tü mö mãk! | Un mensaje desde Lyon: ¡Te extraño! |  |
+| `07c1933c6c` | bonjour, mon cœur! comment ça va aujourd'hui? | bõ-ZHUR, mõ kör! ko-MÃ sa va o-zhur-DÜI? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `87effa334e` | ta mère dit que tu as de la fièvre. | ta mèr di kö tü a dö la fièvr. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `182ddd3327` | bois du thé et dors beaucoup. | bua dü té é dor bo-KU. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `bbaf22deb2` | ne va pas au travail demain. | nö va pa o tra-VAI dö-MẼ. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `ecb73efe19` | je prie pour toi. | zhö pri pur tua. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `87751f190b` | bon rétablissement! que Dieu te bénisse! | bõ ré-ta-blis-MÃ! kö diö tö bé-NIS! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `c0d0e73720` | un jour, Julie est allée au marché. | ẽ zhur, zhü-LI è za-LÉ o mar-SHÉ. | La billetera perdida: Un día, Julie fue al mercado. |  |
+| `a034f20487` | tout à coup, elle a dit: "où est mon portefeuille?" | tu a ku, èl a di: "u è mõ port-FÖI?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `f2f80479aa` | elle était très inquiète. | èl é-TÈ trè zẽ-KIÈT. | La billetera perdida: Estaba muy preocupada. |  |
+| `2ab8df6791` | un homme a dit: "c'est votre portefeuille?" | ẽ om a di: "sé votr port-FÖI?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `4f28a47cd0` | "oui! merci!" a dit Julie. | "ui! mèr-SI!" a di zhü-LI. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Julie. |  |
+| `606df014d2` | finalement, elle était contente. "Dieu merci!" | fi-nal-MÃ, èl é-TÈ kõ-TÃT. "diö mèr-SI!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

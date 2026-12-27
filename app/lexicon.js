@@ -649,3 +649,25 @@ return {
   "zéro": L("cero", ["cero"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Claire": { en: "Claire (un nombre)", match: ["claire"] },
+  "professeure": { en: "profesora", match: [] },
+  "musique": { en: "música", match: ["música"] },
+  "pain": { en: "pan", match: ["pan"] },
+  "lait": { en: "leche", match: ["leche"] },
+  "d'œufs": { en: "(de) huevos", match: ["huevos"] },
+  "n'achète": { en: "(no) compres", match: ["compres"] },
+  "maintenant": { en: "ahora", match: ["ahora"] },
+  "beau": { en: "bonito", match: ["bonito"] },
+  "cuisine": { en: "la comida, la cocina", match: ["la comida"] },
+  "l'hôtel": { en: "el hotel", match: ["el hotel"] },
+  "cœur": { en: "corazón (mon cœur: mi amor)", match: [] },
+  "bois": { en: "toma, bebe", match: ["toma"] },
+  "thé": { en: "té", match: ["té"] },
+  "prie": { en: "oro, rezo", match: [] },
+  "Julie": { en: "Julie (un nombre)", match: ["julie"] },
+  "était": { en: "estaba, era", match: ["estaba"] },
+  "homme": { en: "un hombre", match: ["un hombre"] },
+});

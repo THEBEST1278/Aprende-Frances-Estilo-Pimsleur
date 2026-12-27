@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 770 recorded so far.
+For a man: these are the forms a man says. 0 of 786 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -970,3 +970,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `22390ad11c` | Paris | pa-RI | example for r: París |  |
 | `cb00b3bdc9` | hôtel | o-TÈL | name of h (letter) |  |
 | `8c577c0b70` | travail | tra-VAI | example for ill: trabajo |  |
+
+## Short texts
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `a2eb2f8958` | ouvert | tu-VÈR | Letreros en la calle: Abierto |  |
+| `7d20d89aae` | fermé aujourd'hui | fèr-MÉ o-zhur-DÜI | Letreros en la calle: Cerrado hoy |  |
+| `092ec58085` | sortie | sor-TI | Letreros en la calle: Salida |  |
+| `33493e49f8` | toilettes | tua-LÈT | Letreros en la calle: Baño |  |
+| `ef21f1b60d` | pharmacie | far-ma-SI | Letreros en la calle: Farmacia |  |
+| `df581ee363` | salut! pardon, je suis en retard. | sa-LÜ! par-DÕ, zhö süi ã rö-TAR. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `92b0c159a9` | il pleut beaucoup. | il plö bo-KU. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `1665c9045b` | je suis dans le bus. | zhö süi dã lö büs. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `8cd0e70211` | je suis au café dans dix minutes. | zhö süi o ka-FÉ dã di mi-NÜT. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `e8ed96550e` | j'ai très faim! à plus tard! | zhé trè fẽ! a plü tar! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `c0d0e73720` | un jour, Julie est allée au marché. | ẽ zhur, zhü-LI è za-LÉ o mar-SHÉ. | La billetera perdida: Un día, Julie fue al mercado. |  |
+| `a034f20487` | tout à coup, elle a dit: "où est mon portefeuille?" | tu a ku, èl a di: "u è mõ port-FÖI?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `f2f80479aa` | elle était très inquiète. | èl é-TÈ trè zẽ-KIÈT. | La billetera perdida: Estaba muy preocupada. |  |
+| `2ab8df6791` | un homme a dit: "c'est votre portefeuille?" | ẽ om a di: "sé votr port-FÖI?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `4f28a47cd0` | "oui! merci!" a dit Julie. | "ui! mèr-SI!" a di zhü-LI. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Julie. |  |
+| `606df014d2` | finalement, elle était contente. "Dieu merci!" | fi-nal-MÃ, èl é-TÈ kõ-TÃT. "diö mèr-SI!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
