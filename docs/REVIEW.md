@@ -32,3 +32,11 @@ the word meanings in [app/lexicon.js](../app/lexicon.js).
 | `galette` | *Rosca de reyes* for *galette des rois*: explained well enough? |
 | `un` (sound) | It is taught as the same sound as *in*, as in Paris. Fine for you? |
 | false friends | *subir*, *constipé*, *équipage*, *gâteau*: are the Spanish meanings right? |
+| All of B1 | Units 39 to 50, their conversations and the five longer texts: written by the author, not read by a native speaker yet. |
+| `what-were-you-like` | *tu étais comment, enfant?*: natural, or *comment tu étais, petit?* |
+| `so-you-know` | *pour que tu saches*: natural for a friendly "just so you know"? |
+| `hope-no-rain` | *j'espère qu'il ne va pas pleuvoir*: or *qu'il ne pleuvra pas*? |
+| `wish-could` | *j'aimerais pouvoir y aller*: natural? |
+| `have-receipt` | *j'ai le ticket de caisse*: still what people say in a shop? |
+| `let-me-know` | *tiens-moi au courant*: or *tu me diras*? |
+| `lord-thank-you` | *Seigneur, nous te remercions*: or *nous te rendons grâce*? |

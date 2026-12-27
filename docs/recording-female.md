@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 802 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1264 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -934,6 +934,503 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `da1c8ef0ba` | tout à coup, il a commencé à pleuvoir. | tu ta ku, i la ko-mã-SÉ a plö-VUAR. | conversation: De repente, empezó a llover. |  |
 | `6d8db42dcd` | alors j'ai pris un taxi, et finalement je suis arrivée en retard! | a-LOR zhé pri zẽ tak-SI, é fi-nal-MÃ zhö süi za-ri-VÉ ã rö-TAR! | conversation: ¡Así que tomé un taxi, y al final llegué tarde! |  |
 
+## Unidad 39 · Cómo era antes
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `219cfd790a` | quand j'étais enfant | kã zhé-TÈ ã-FÃ | cuando era niña |  |
+| `28ad0ff2f8` | j'étais enfant | zhé-TÈ ã-FÃ | part of: cuando era niña |  |
+| `6b93d83ef2` | j'ai été |  | example in the note for: cuando era niña |  |
+| `631c2188b6` | j'étais |  | example in the note for: cuando era niña |  |
+| `b0136ce60c` | on vivait à la campagne | õ vi-VÈ a la kã-PAÑ | vivíamos en el campo |  |
+| `4ada1e8ceb` | à la campagne | a la kã-PAÑ | part of: vivíamos en el campo |  |
+| `15612b7656` | on vit |  | example in the note for: vivíamos en el campo |  |
+| `4603f3b53a` | on vivait |  | example in the note for: vivíamos en el campo |  |
+| `e8869a7598` | avant, je jouais au foot | a-VÃ, zhö zhu-È o fut | antes jugaba futbol |  |
+| `ffded8a699` | je jouais au foot | zhö zhu-È o fut | part of: antes jugaba futbol |  |
+| `967f9fdf1e` | ma grand-mère cuisinait très bien | ma grã-MÈR küi-zi-NÈ trè biẽ | mi abuela cocinaba muy rico |  |
+| `285c41ce8a` | cuisinait très bien | küi-zi-NÈ trè biẽ | part of: mi abuela cocinaba muy rico |  |
+| `751dd555dc` | il n'y avait pas internet | il ni a-VÈ pa ẽ-tèr-NÈT | no había internet |  |
+| `334e1cee10` | pas internet | pa ẽ-tèr-NÈT | part of: no había internet |  |
+| `a53baf0170` | on allait à la mer tous les étés | õ na-LÈ a la mèr tu lé zé-TÉ | íbamos al mar todos los veranos |  |
+| `1a770142af` | tous les étés | tu lé zé-TÉ | part of: íbamos al mar todos los veranos |  |
+| `50ad1d8385` | tu étais comment, enfant? | tü é-TÈ ko-MÃ, ã-FÃ? | ¿cómo eras de niño? |  |
+| `ca27465ce1` | tu étais comment? |  | example in the note for: ¿cómo eras de niño? |  |
+| `8f88adfbde` | j'étais très timide | zhé-TÈ trè ti-MID | era muy tímida |  |
+| `8498bd0057` | très timide | trè ti-MID | part of: era muy tímida |  |
+| `e31c069931` | j'aimais les chevaux | zhè-MÈ lé shö-VO | me gustaban los caballos |  |
+| `4eb14e1cf5` | les chevaux | lé shö-VO | part of: me gustaban los caballos |  |
+| `dbac8f477b` | un cheval |  | example in the note for: me gustaban los caballos |  |
+| `ce88c8f30e` | deux chevaux |  | example in the note for: me gustaban los caballos |  |
+| `296fca7860` | ce n'est plus comme ça | sö nè plü kom sa | ya no es así |  |
+| `518a69b04f` | plus comme ça | plü kom sa | part of: ya no es así |  |
+| `30a6159ce9` | ne plus |  | example in the note for: ya no es así |  |
+| `313ba396c9` | je ne fume plus |  | example in the note for: ya no es así |  |
+| `b1d374e1c7` | je me souviens de tout | zhö mö su-VIẼ dö tu | me acuerdo de todo |  |
+| `4b3546586a` | de tout | dö tu | part of: me acuerdo de todo |  |
+| `f0c150ae1f` | tout a changé | tu ta shã-ZHÉ | todo ha cambiado |  |
+| `70e2be0fc2` | a changé | a shã-ZHÉ | part of: todo ha cambiado |  |
+| `deeea99a35` | regarde, cette photo, c'est quand j'étais enfant. | rö-GARD, sèt fo-TO, sé kã zhé-TÈ zã-FÃ. | conversation: Mira, esta foto es de cuando era niña. |  |
+| `e1e7483d4c` | c'est magnifique! vous habitiez où? | sé ma-ñi-FIK! vu za-bi-TIÉ u? | conversation: ¡Qué bonita! ¿Dónde vivían? |  |
+| `4592875506` | on vivait à la campagne, avec mes grands-parents. il n'y avait pas internet, pas de téléphone. | õ vi-VÈ a la kã-PAÑ, a-VÈK mé grã-pa-RÃ. il ni a-VÈ pa ẽ-tèr-NÈT, pa dö té-lé-FON. | conversation: Vivíamos en el campo, con mis abuelos. No había internet ni teléfono. |  |
+| `1eba399313` | et qu'est-ce que vous faisiez? | é kès kö vu fö-ZIÉ? | conversation: ¿Y qué hacían? |  |
+| `adf3438574` | on jouait dehors toute la journée. on allait à la rivière, et ma grand-mère cuisinait très bien. | õ zhu-È dö-OR tut la zhur-NÉ. õ na-LÈ a la ri-VIÈR, é ma grã-MÈR küi-zi-NÈ trè biẽ. | conversation: Jugábamos afuera todo el día. Íbamos al río, y mi abuela cocinaba muy rico. |  |
+| `7fbe77f623` | et toi? tu étais comment, enfant? | é tua? tü é-TÈ ko-MÃ, ã-FÃ? | conversation: ¿Y tú? ¿Cómo eras de niño? |  |
+| `2c3d8ca8bb` | j'étais très timide, mais j'aimais les chevaux. | zhé-TÈ trè ti-MID, mè zhè-MÈ lé shö-VO. | conversation: Era muy tímida, pero me gustaban los caballos. |  |
+| `3633de3772` | et tu les aimes toujours? | é tü lé zèm tu-ZHUR? | conversation: ¿Y todavía te gustan? |  |
+| `178e3dcd93` | oui, mais maintenant j'habite en ville. ce n'est plus comme ça. | ui, mè mẽt-NÃ zha-BIT ã vil. sö nè plü kom sa. | conversation: Sí, pero ahora vivo en la ciudad. Ya no es así. |  |
+| `39e28bb7a2` | c'est vrai. tout a changé. | sé vrè. tu ta shã-ZHÉ. | conversation: Es verdad. Todo ha cambiado. |  |
+| `1613899594` | mais vous vous souvenez de tout. | mè vu vu suv-NÉ dö tu. | conversation: Pero usted se acuerda de todo. |  |
+| `8997350c1d` | de tout, Dieu merci. viens, je vais te montrer d'autres photos. | dö tu, diö mèr-SI. viẽ, zhö vè tö mõ-TRÉ dotr fo-TO. | conversation: De todo, gracias a Dios. Ven, te voy a enseñar más fotos. |  |
+
+## Unidad 40 · Lo que estaba pasando
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `05af43a6cb` | je cuisinais quand tu as appelé | zhö küi-zi-NÈ kã tü a a-PLÉ | estaba cocinando cuando llamaste |  |
+| `4f424ad9ab` | quand tu as appelé | kã tü a a-PLÉ | part of: estaba cocinando cuando llamaste |  |
+| `17f89b0c29` | je cuisinais |  | example in the note for: estaba cocinando cuando llamaste |  |
+| `52dcf2563d` | tu as appelé |  | example in the note for: estaba cocinando cuando llamaste |  |
+| `7088f22c67` | j'allais t'appeler | zha-LÈ ta-PLÉ | te iba a llamar |  |
+| `93f5c15a59` | pendant que je dormais | pã-DÃ kö zhö dor-MÈ | mientras dormía |  |
+| `9e3b8eeb53` | je dormais | zhö dor-MÈ | part of: mientras dormía |  |
+| `efeeb2e559` | j'ai oublié | zhé u-bli-IÉ | se me olvidó |  |
+| `57f4cdffa0` | j'ai fait tomber mon téléphone | zhé fè tõ-BÉ mõ té-lé-FON | se me cayó el teléfono |  |
+| `844f4edb7b` | mon téléphone | mõ té-lé-FON | part of: se me cayó el teléfono |  |
+| `f71ac13092` | je ne savais pas | zhö nö sa-VÈ pa | no sabía |  |
+| `f76e8cf5bd` | je savais pas |  | example in the note for: no sabía |  |
+| `520098691d` | qu'est-ce que tu faisais? | kès kö tü fö-ZÈ? | ¿qué estabas haciendo? |  |
+| `73f717ea9b` | tu faisais? | tü fö-ZÈ? | part of: ¿qué estabas haciendo? |  |
+| `a883cc7bc7` | je m'en suis rendu compte trop tard | zhö mã süi rã-DÜ kõt tro tar | me di cuenta demasiado tarde |  |
+| `6329a36443` | trop tard | tro tar | part of: me di cuenta demasiado tarde |  |
+| `3af541fec1` | se rendre compte |  | example in the note for: me di cuenta demasiado tarde |  |
+| `58e90901c2` | il y avait beaucoup de monde | il i a-VÈ bo-KU dö mõd | había mucha gente |  |
+| `503c5a43b4` | beaucoup de monde | bo-KU dö mõd | part of: había mucha gente |  |
+| `b44b99dc45` | le monde |  | example in the note for: había mucha gente |  |
+| `f4a1dbc6ce` | personne ne me l'a dit | pèr-SON nö mö la di | nadie me dijo |  |
+| `4e720d9f47` | me l'a dit | mö la di | part of: nadie me dijo |  |
+| `c4a1899fcf` | quand je suis sortie, il ne pleuvait plus | kã zhö süi sor-TI, il nö plö-VÈ plü | cuando salí, ya no llovía |  |
+| `736b0fd352` | il ne pleuvait plus | il nö plö-VÈ plü | part of: cuando salí, ya no llovía |  |
+| `4ff1d307d1` | c'est pour ça que je suis arrivée en retard | sé pur sa kö zhö süi za-ri-VÉ ã rö-TAR | por eso llegué tarde |  |
+| `5865d4b60b` | en retard | ã rö-TAR | part of: por eso llegué tarde |  |
+| `a14db089e0` | enfin! qu'est-ce que tu faisais? | ã-FẼ! kès kö tü fö-ZÈ? | conversation: ¡Por fin! ¿Qué estabas haciendo? |  |
+| `bd96da91b8` | pardon, j'allais t'appeler, mais j'ai fait tomber mon téléphone. | par-DÕ, zha-LÈ ta-PLÉ, mè zhé fè tõ-BÉ mõ té-lé-FON. | conversation: Perdón, te iba a llamar, pero se me cayó el teléfono. |  |
+| `534e2d9305` | c'est pas vrai! où ça? | sé pa vrè! u sa? | conversation: ¡No manches! ¿Dónde? |  |
+| `accff3c971` | dans le métro. il y avait beaucoup de monde, et je ne m'en suis pas rendu compte. | dã lö mé-TRO. il i a-VÈ bo-KU dö mõd, é zhö nö mã süi pa rã-DÜ kõt. | conversation: En el metro. Había mucha gente y no me di cuenta. |  |
+| `27e58cfb94` | oh là là! et tu l'as retrouvé? | o la la! é tü la rö-tru-VÉ? | conversation: ¡Ay, no! ¿Y lo encontraste? |  |
+| `58b1c60afb` | oui. une dame l'a vu pendant que je sortais. | ui. ün dam la vü pã-DÃ kö zhö sor-TÈ. | conversation: Sí. Una señora lo vio mientras yo salía. |  |
+| `67946e3491` | heureusement. il y a encore des gens bien. | ö-röz-MÃ. il i a ã-KOR dé zhã biẽ. | conversation: Qué bueno. Todavía hay gente buena. |  |
+| `0f16017dd7` | oui, mais c'est pour ça que je suis arrivée en retard. et le film? | ui, mè sé pur sa kö zhö süi za-ri-VÉ ã rö-TAR. é lö film? | conversation: Sí, pero por eso llegué tarde. ¿Y la película? |  |
+| `ff028d7142` | il a déjà commencé, mais ce n'est pas grave. il pleuvait, et personne n'est arrivé à l'heure. | i la dé-ZHA ko-mã-SÉ, mè sö nè pa grav. il plö-VÈ, é pèr-SON nè ta-ri-VÉ a lör. | conversation: Ya empezó, pero no pasa nada. Estaba lloviendo y nadie llegó a tiempo. |  |
+| `f190575dfb` | quand je suis sortie de chez moi, il ne pleuvait plus. | kã zhö süi sor-TI dö shè mua, il nö plö-VÈ plü. | conversation: Cuando salí de mi casa, ya no llovía. |  |
+| `254440808b` | allez, on y va. moi, j'achète le popcorn. | a-LÉ, õ ni va. mua, zha-SHÈT lö pop-KORN. | conversation: Ándale, vamos. Yo compro las palomitas. |  |
+
+## Unidad 41 · Lo que había pasado antes
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `661e61069d` | je n'avais jamais vu ça | zhö na-VÈ zha-MÈ vü sa | nunca había visto algo así |  |
+| `cfdd8da56e` | jamais vu ça | zha-MÈ vü sa | part of: nunca había visto algo así |  |
+| `2c99247cfa` | j'avais vu |  | example in the note for: nunca había visto algo así |  |
+| `8ae8dc3cbc` | j'ai vu |  | example in the note for: nunca había visto algo así |  |
+| `7e4d79ffa2` | quand je suis arrivée, il était déjà parti | kã zhö süi za-ri-VÉ, i lé-TÈ dé-ZHA par-TI | cuando llegué, él ya se había ido |  |
+| `7191295752` | il était déjà parti | i lé-TÈ dé-ZHA par-TI | part of: cuando llegué, él ya se había ido |  |
+| `27a06dc5c5` | j'avais déjà mangé | zha-VÈ dé-ZHA mã-ZHÉ | ya había comido |  |
+| `930781d3c6` | j'avais laissé la clé à l'intérieur | zha-VÈ lè-SÉ la klé a lẽ-té-RIÖR | había dejado la llave adentro |  |
+| `68a7661e8e` | à l'intérieur | a lẽ-té-RIÖR | part of: había dejado la llave adentro |  |
+| `e2f2f4a5b3` | je n'avais pas chargé mon téléphone | zhö na-VÈ pa shar-ZHÉ mõ té-lé-FON | no había cargado mi teléfono |  |
+| `fa88f6436a` | tu me l'avais promis | tü mö la-VÈ pro-MI | me lo habías prometido |  |
+| `62217a4115` | on avait rendez-vous à six heures | õ na-VÈ rã-dé-VU a si ZÖR | habíamos quedado a las seis |  |
+| `b95c094a61` | à six heures | a si ZÖR | part of: habíamos quedado a las seis |  |
+| `fa47b0c11a` | un rendez-vous |  | example in the note for: habíamos quedado a las seis |  |
+| `e7c67666d7` | je suis ici depuis deux ans | zhö süi zi-SI dö-PUI dö ZÃ | llevo dos años aquí |  |
+| `d4e5132f0c` | depuis deux ans | dö-PUI dö ZÃ | part of: llevo dos años aquí |  |
+| `62d599ee22` | ça fait longtemps que je ne t'ai pas vu | sa fè lõ-TÃ kö zhö nö té pa vü | hace mucho que no te veo |  |
+| `a11f4b1acf` | je ne t'ai pas vu | zhö nö té pa vü | part of: hace mucho que no te veo |  |
+| `463115cd9d` | je viens d'arriver | zhö viẽ da-ri-VÉ | acabo de llegar |  |
+| `458009914c` | je n'ai pas encore fini | zhö nè pa zã-KOR fi-NI | todavía no termino |  |
+| `4a3c6fa57e` | pas encore fini | pa zã-KOR fi-NI | part of: todavía no termino |  |
+| `e902226603` | tu apprends le français depuis combien de temps? | tü a-PRÃ lö frã-SÈ dö-PUI kõ-BIẼ dö tã? | ¿cuánto llevas estudiando francés? |  |
+| `1a5e368297` | depuis combien de temps? | dö-PUI kõ-BIẼ dö tã? | part of: ¿cuánto llevas estudiando francés? |  |
+| `f5b7b5216d` | salut! ça fait longtemps que je ne t'ai pas vu! | sa-LÜ! sa fè lõ-TÃ kö zhö nö té pa vü! | conversation: ¡Hola! ¡Hace mucho que no te veo! |  |
+| `8af2c54d40` | quelle surprise! je viens d'arriver à Lyon. | kèl sür-PRIZ! zhö viẽ da-ri-VÉ a liõ. | conversation: ¡Qué sorpresa! Acabo de llegar a Lyon. |  |
+| `e84fce3790` | moi, je suis ici depuis deux ans. je ne te l'avais pas dit? | mua, zhö süi zi-SI dö-PUI dö ZÃ. zhö nö tö la-VÈ pa di? | conversation: Yo llevo dos años aquí. ¿No te lo había dicho? |  |
+| `bd8514119d` | non, je ne savais pas. la dernière fois, on avait rendez-vous à six heures... | nõ, zhö nö sa-VÈ pa. la dèr-NIÈR fua, õ na-VÈ rã-dé-VU a si ZÖR... | conversation: No, no sabía. La última vez habíamos quedado a las seis... |  |
+| `188f1daef1` | ah oui! et quand je suis arrivée, tu étais déjà parti. | a ui! é kã zhö süi za-ri-VÉ, tü é-TÈ dé-ZHA par-TI. | conversation: ¡Ah, sí! Y cuando llegué, ya te habías ido. |  |
+| `f298249559` | je t'ai attendu une heure. tu me l'avais promis! | zhö té a-tã-DÜ ün ÖR. tü mö la-VÈ pro-MI! | conversation: Te esperé una hora. ¡Me lo habías prometido! |  |
+| `a6514e830e` | désolé. je n'avais pas chargé mon téléphone, et j'avais laissé mes clés à l'intérieur. | dé-zo-LÉ. zhö na-VÈ pa shar-ZHÉ mõ té-lé-FON, é zha-VÈ lè-SÉ mé klé a lẽ-té-RIÖR. | conversation: Perdón. No había cargado mi teléfono y había dejado mis llaves adentro. |  |
+| `83f2f5d96d` | ce n'est pas grave. tu as déjà mangé? | sö nè pa grav. tü a dé-ZHA mã-ZHÉ? | conversation: No pasa nada. ¿Ya comiste? |  |
+| `e4a4c1d440` | pas encore. tu connais les bouchons? | pa zã-KOR. tü ko-NÈ lé bu-SHÕ? | conversation: Todavía no. ¿Conoces los bouchons? |  |
+| `1a09c4c802` | non, qu'est-ce que c'est? | nõ, kès kö sé? | conversation: No, ¿qué son? |  |
+| `9ada03d02b` | des petits restaurants de Lyon. viens, cette fois, c'est moi qui paie. | dé pö-TI rès-to-RÃ dö liõ. viẽ, sèt fua, sé mua ki pè. | conversation: Unos restaurantitos de Lyon. Ven, ahora sí, yo invito. |  |
+
+## Unidad 42 · Deseos y esperanzas
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `3aa0c2e118` | je veux que tu viennes | zhö vö kö tü vièn | quiero que vengas |  |
+| `5730ab6c53` | que tu viennes | kö tü vièn | part of: quiero que vengas |  |
+| `7979332568` | tu viens |  | example in the note for: quiero que vengas |  |
+| `f6c9fad843` | j'espère que tu vas bien | zhès-PÈR kö tü va biẽ | espero que estés bien |  |
+| `91f2d6c5e2` | tu vas bien | tü va biẽ | part of: espero que estés bien |  |
+| `618929c392` | j'espère que |  | example in the note for: espero que estés bien |  |
+| `e547dddb18` | j'espère qu'il ne va pas pleuvoir | zhès-PÈR kil nö va pa plö-VUAR | espero que no llueva |  |
+| `3894bc6353` | il ne va pas pleuvoir | il nö va pa plö-VUAR | part of: espero que no llueva |  |
+| `8bab827ac6` | j'ai besoin que tu m'aides | zhé bö-ZUẼ kö tü mèd | necesito que me ayudes |  |
+| `776c8d853c` | que tu m'aides | kö tü mèd | part of: necesito que me ayudes |  |
+| `d3ae89fd83` | tu veux que je t'emmène? | tü vö kö zhö tã-MÈN? | ¿quieres que te lleve? |  |
+| `6be56f9136` | que je t'emmène? | kö zhö tã-MÈN? | part of: ¿quieres que te lleve? |  |
+| `6499074aab` | je suis contente que tu sois là | zhö süi kõ-TÃT kö tü sua la | me alegra que estés aquí |  |
+| `06a46dda83` | que tu sois là | kö tü sua la | part of: me alegra que estés aquí |  |
+| `7e560f2e85` | il vaut mieux que tu te reposes | il vo miö kö tü tö rö-POZ | es mejor que descanses |  |
+| `1683119f36` | que tu te reposes | kö tü tö rö-POZ | part of: es mejor que descanses |  |
+| `d5ab2e29d2` | repose-toi bien | rö-poz-TUA biẽ | que descanses |  |
+| `b2912c34e9` | bon voyage | bõ vua-IAZH | que tengas buen viaje |  |
+| `9103b8b123` | je ne veux pas que tu partes | zhö nö vö pa kö tü part | no quiero que te vayas |  |
+| `8fed9dd4d6` | que tu partes | kö tü part | part of: no quiero que te vayas |  |
+| `686224b785` | dis-lui de m'appeler | di-LÜI dö ma-PLÉ | dile que me llame |  |
+| `fc5a3ea1ab` | de m'appeler | dö ma-PLÉ | part of: dile que me llame |  |
+| `4cc535883a` | pour que tu saches | pur kö tü sash | para que sepas |  |
+| `af8a923986` | tu as tout? tu veux que je t'emmène à la gare? | tü a tu? tü vö kö zhö tã-MÈN a la gar? | conversation: ¿Ya tienes todo? ¿Quieres que te lleve a la estación? |  |
+| `57f9984c61` | oui, je veux bien. j'espère qu'il n'y a pas de grève. | ui, zhö vö biẽ. zhès-PÈR kil ni a pa dö grèv. | conversation: Sí, por favor. Espero que no haya huelga. |  |
+| `87edc15ef3` | j'espère aussi. ton train part à quelle heure? | zhès-PÈR o-SI. tõ trẽ par a kèl ÖR? | conversation: Yo también espero que no. ¿A qué hora sale tu tren? |  |
+| `c1418e3322` | à neuf heures. j'ai besoin que tu m'aides avec cette valise. | a nö VÖR. zhé bö-ZUẼ kö tü mèd a-VÈK sèt va-LIZ. | conversation: A las nueve. Necesito que me ayudes con esta maleta. |  |
+| `0a6373a1b1` | bien sûr. je ne veux pas que tu partes, tu sais. | biẽ sür. zhö nö vö pa kö tü part, tü sè. | conversation: Claro. No quiero que te vayas, ¿eh? |  |
+| `0573ff2f48` | moi non plus, je ne veux pas partir. je veux que tu viennes me voir. | mua nõ plü, zhö nö vö pa par-TIR. zhö vö kö tü vièn mö vuar. | conversation: Yo tampoco quiero irme. Quiero que vengas a verme. |  |
+| `0364f08e58` | je te le promets. ma mère a fait des sandwichs, pour que tu manges dans le train. | zhö tö lö pro-MÈ. ma mèr a fè dé sã-DUITSH, pur kö tü mãzh dã lö trẽ. | conversation: Te lo prometo. Mi mamá hizo unas tortas, para que comas en el tren. |  |
+| `8023efeb5c` | elle est trop gentille! dis-lui merci beaucoup. | èl è tro zhã-TIY! di-LÜI mèr-SI bo-KU. | conversation: ¡Qué linda! Dile que muchas gracias. |  |
+| `08f4303aaa` | appelle-moi quand tu arrives, pour que je ne m'inquiète pas. | a-pèl-MUA kã tü a-RIV, pur kö zhö nö mẽ-KIÈT pa. | conversation: Llámame cuando llegues, para que no me preocupe. |  |
+| `d767b95a3b` | oui. je suis contente qu'on soit amis. | ui. zhö süi kõ-TÃT kõ sua ta-MI. | conversation: Sí. Me alegra que seamos amigos. |  |
+| `940294e1c6` | moi aussi. bon voyage! que Dieu te garde. | mua o-SI. bõ vua-IAZH! kö diö tö gard. | conversation: A mí también. ¡Buen viaje! Que Dios te cuide. |  |
+
+## Unidad 43 · Decir lo que piensas
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `2d67e9bb03` | d'après moi | da-PRÈ mua | según yo |  |
+| `59fb225cdb` | je crois que oui | zhö krua kö ui | creo que sí |  |
+| `6fa32c23f7` | que oui | kö ui | part of: creo que sí |  |
+| `fde4afaf3c` | je crois que non |  | example in the note for: creo que sí |  |
+| `213358e89f` | je ne pense pas que ce soit une bonne idée | zhö nö pãs pa kö sö sua ün bun i-DÉ | no creo que sea una buena idea |  |
+| `5ac30ebfca` | une bonne idée | ün bun i-DÉ | part of: no creo que sea una buena idea |  |
+| `6f923547de` | je pense que c'est |  | example in the note for: no creo que sea una buena idea |  |
+| `030a4e922b` | je ne pense pas que ce soit |  | example in the note for: no creo que sea una buena idea |  |
+| `030e04e644` | je ne suis pas d'accord avec toi | zhö nö süi pa da-KOR a-VÈK tua | no estoy de acuerdo contigo |  |
+| `a3005d6b67` | avec toi | a-VÈK tua | part of: no estoy de acuerdo contigo |  |
+| `43608b0644` | ça dépend | sa dé-PÃ | depende |  |
+| `f57118ab16` | d'un côté c'est bien, de l'autre c'est cher | dẽ ko-TÉ sé biẽ, dö lotr sé shèr | por un lado está bien, por otro lado es caro |  |
+| `0741b5165d` | de l'autre c'est cher | dö lotr sé shèr | part of: por un lado está bien, por otro lado es caro |  |
+| `f2015726c5` | je suis sûre | zhö süi sür | estoy segura |  |
+| `9219946087` | c'est vrai, mais ce n'est pas si facile | sé vrè, mè sö nè pa si fa-SIL | es verdad, pero no es tan fácil |  |
+| `4b2dcbba4a` | pas si facile | pa si fa-SIL | part of: es verdad, pero no es tan fácil |  |
+| `ed9a9e5f1f` | je doute qu'il vienne | zhö dut kil vièn | dudo que venga |  |
+| `b9e0dd5998` | qu'il vienne | kil vièn | part of: dudo que venga |  |
+| `878eb2d55c` | même si c'est difficile | mèm si sé di-fi-SIL | aunque sea difícil |  |
+| `d7b7a9f7e8` | même si c'est |  | example in the note for: aunque sea difícil |  |
+| `a740aef41a` | j'ai changé d'avis | zhé shã-ZHÉ da-VI | cambié de opinión |  |
+| `82f1778376` | ça vaut la peine d'essayer | sa vo la pèn dè-sè-IÉ | vale la pena intentarlo |  |
+| `576b1afeaf` | d'essayer | dè-sè-IÉ | part of: vale la pena intentarlo |  |
+| `b33bbb7dfc` | tu en penses quoi? c'est mieux de vivre à Paris ou dans un village? | tü ã pãs kua? sé miö dö vivr a pa-RI u dã zẽ vi-LAZH? | conversation: ¿Tú qué piensas? ¿Es mejor vivir en París o en un pueblo? |  |
+| `ebf35df31f` | ça dépend. d'après moi, un village est plus calme. | sa dé-PÃ. da-PRÈ mua, ẽ vi-LAZH è plü kalm. | conversation: Depende. Según yo, un pueblo es más tranquilo. |  |
+| `1d105ae95c` | je ne suis pas d'accord avec toi. dans un village, il n'y a pas de travail. | zhö nö süi pa da-KOR a-VÈK tua. dã zẽ vi-LAZH, il ni a pa dö tra-VAI. | conversation: No estoy de acuerdo contigo. En un pueblo no hay trabajo. |  |
+| `27893585fc` | c'est vrai, mais je ne pense pas que ce soit si difficile. beaucoup de gens travaillent chez eux. | sé vrè, mè zhö nö pãs pa kö sö sua si di-fi-SIL. bo-KU dö zhã tra-VAI shè zö. | conversation: Es verdad, pero no creo que sea tan difícil. Mucha gente trabaja en su casa. |  |
+| `0580df1ac2` | d'un côté, oui. de l'autre, internet ne marche pas bien. | dẽ ko-TÉ, ui. dö lotr, ẽ-tèr-NÈT nö marsh pa biẽ. | conversation: Por un lado, sí. Por otro lado, el internet no funciona bien. |  |
+| `c6dfef2ff7` | tu es sûr? dans le village de ma tante, ça marche très bien. | tü è sür? dã lö vi-LAZH dö ma tãt, sa marsh trè biẽ. | conversation: ¿Estás seguro? En el pueblo de mi tía funciona muy bien. |  |
+| `04fc7f2d6f` | bon, je crois que tu as raison. et tu ne t'ennuies pas? | bõ, zhö krua kö tü a rè-ZÕ. é tü nö tã-NÜI pa? | conversation: Bueno, creo que tienes razón. ¿Y no te aburres? |  |
+| `0a876ce8eb` | non. les gens se parlent, et tout le monde se connaît. | nõ. lé zhã sö parl, é tu lö mõd sö ko-NÈ. | conversation: No. La gente platica, y todos se conocen. |  |
+| `3a4288e5da` | c'est ça, le problème! tout le monde sait tout! | sé sa, lö pro-BLÈM! tu lö mõd sè tu! | conversation: ¡Ese es el problema! ¡Todos saben todo! |  |
+| `c284ff1864` | c'est vrai! mais ça vaut la peine d'essayer. | sé vrè! mè sa vo la pèn dè-sè-IÉ. | conversation: ¡Es verdad! Pero vale la pena intentarlo. |  |
+| `5523a0f73e` | je vais peut-être changer d'avis. mais seulement pour le fromage! | zhö vè pö-TÈTR shã-ZHÉ da-VI. mè söl-MÃ pur lö fro-MAZH! | conversation: A lo mejor cambio de opinión. ¡Pero solo por el queso! |  |
+
+## Unidad 44 · Si pudiera
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `b71b4362bc` | si j'avais le temps, j'irais | si zha-VÈ lö tã, zhi-RÈ | si tuviera tiempo, iría |  |
+| `9dee6d848c` | j'irais | zhi-RÈ | part of: si tuviera tiempo, iría |  |
+| `ca3f827234` | si j'avais |  | example in the note for: si tuviera tiempo, iría |  |
+| `b10698230a` | si j'étais toi | si zhé-TÈ tua | si yo fuera tú |  |
+| `86eb30ef78` | à ta place |  | example in the note for: si yo fuera tú |  |
+| `84619f3a5e` | j'aimerais voyager plus | zhèm-RÈ vua-ia-ZHÉ plüs | me gustaría viajar más |  |
+| `f0f5845246` | voyager plus | vua-ia-ZHÉ plüs | part of: me gustaría viajar más |  |
+| `326e3ce5dc` | qu'est-ce que tu ferais? | kès kö tü fö-RÈ? | ¿qué harías? |  |
+| `7b182777f7` | tu ferais? | tü fö-RÈ? | part of: ¿qué harías? |  |
+| `e72e440e17` | si je pouvais, je vivrais ici | si zhö pu-VÈ, zhö vi-VRÈ i-SI | si pudiera, viviría aquí |  |
+| `2007c1209b` | je vivrais ici | zhö vi-VRÈ i-SI | part of: si pudiera, viviría aquí |  |
+| `cf8d1bbddc` | j'aimerais pouvoir y aller | zhèm-RÈ pu-VUAR i a-LÉ | me gustaría poder ir |  |
+| `808f30cd88` | pouvoir y aller | pu-VUAR i a-LÉ | part of: me gustaría poder ir |  |
+| `cdd38e0646` | tu devrais te reposer | tü dö-VRÈ tö rö-po-ZÉ | deberías descansar |  |
+| `bbad629ff9` | te reposer | tö rö-po-ZÉ | part of: deberías descansar |  |
+| `6e47e2c32d` | on pourrait y aller ensemble | õ pu-RÈ i a-LÉ ã-SÃBL | podríamos ir juntos |  |
+| `7cf671925c` | y aller ensemble | i a-LÉ ã-SÃBL | part of: podríamos ir juntos |  |
+| `5f9a91765b` | si tu me l'avais dit | si tü mö la-VÈ di | si me hubieras dicho |  |
+| `10ba624fd4` | ça aurait été mieux | sa o-RÈ té-TÉ miö | hubiera sido mejor |  |
+| `65dbdfc5eb` | s'il fait beau, on ira au parc | sil fè bo, õ ni-RA o park | si hace buen tiempo, vamos al parque |  |
+| `49ddbc776c` | on ira au parc | õ ni-RA o park | part of: si hace buen tiempo, vamos al parque |  |
+| `996449551c` | ce serait génial | sö sö-RÈ zhé-ÑAL | sería genial |  |
+| `535aa2f7a7` | si tu avais un million d'euros, qu'est-ce que tu ferais? | si tü a-VÈ zẽ mi-LIÕ dö-RO, kès kö tü fö-RÈ? | conversation: Si tuvieras un millón de euros, ¿qué harías? |  |
+| `4cf0ae9869` | oh là là! d'abord, je voyagerais dans toute la France. | o la la! da-BOR, zhö vua-iazh-RÈ dã tut la frãs. | conversation: ¡Uy! Primero, viajaría por toda Francia. |  |
+| `48449948aa` | et tu irais où? | é tü i-RÈ u? | conversation: ¿Y a dónde irías? |  |
+| `190d238cbe` | si je pouvais, je vivrais un an en Provence, près de la mer. | si zhö pu-VÈ, zhö vi-VRÈ zẽ nã ã pro-VÃS, prè dö la mèr. | conversation: Si pudiera, viviría un año en Provenza, cerca del mar. |  |
+| `bfc1bbb42e` | si j'étais toi, j'achèterais une maison. | si zhé-TÈ tua, zha-shèt-RÈ zün mè-ZÕ. | conversation: Si yo fuera tú, compraría una casa. |  |
+| `6de5f2afe8` | ce serait génial. et toi, tu ferais quoi? | sö sö-RÈ zhé-ÑAL. é tua, tü fö-RÈ kua? | conversation: Sería genial. ¿Y tú qué harías? |  |
+| `ba4187d572` | j'achèterais une maison à ma mère. et j'aiderais les gens de mon église. | zha-shèt-RÈ zün mè-ZÕ a ma mèr. é zhèd-RÈ lé zhã dö mõ né-GLIZ. | conversation: Le compraría una casa a mi mamá. Y ayudaría a la gente de mi iglesia. |  |
+| `2417285155` | c'est beau. tu devrais l'écrire. | sé bo. tü dö-VRÈ lé-KRIR. | conversation: Qué bonito. Deberías escribirlo. |  |
+| `16dfca041f` | et tu travaillerais? | é tü tra-vai-RÈ? | conversation: ¿Y trabajarías? |  |
+| `470f6db679` | oui, mais moins. j'aimerais avoir plus de temps. | ui, mè muẽ. zhèm-RÈ za-VUAR plüs dö tã. | conversation: Sí, pero menos. Me gustaría tener más tiempo. |  |
+| `9016457a93` | bon, on n'a pas un million, mais s'il fait beau samedi, on pourrait aller à la plage. | bõ, õ na pa zẽ mi-LIÕ, mè sil fè bo sam-DI, õ pu-RÈ ta-LÉ a la plazh. | conversation: Bueno, no tenemos un millón, pero si hace buen tiempo el sábado, podríamos ir a la playa. |  |
+| `a199872db1` | ça marche! ça, c'est possible. | sa marsh! sa, sé po-SIBL. | conversation: ¡Sobres! Eso sí se puede. |  |
+
+## Unidad 45 · Rentar un lugar
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `e4df3411d0` | je cherche un appartement | zhö shèrsh ẽ na-par-tö-MÃ | busco un departamento |  |
+| `605b115249` | un appartement | ẽ na-par-tö-MÃ | part of: busco un departamento |  |
+| `992a027022` | le loyer est de combien par mois? | lö lua-IÉ è dö kõ-BIẼ par mua? | ¿cuánto es la renta al mes? |  |
+| `572cbdc8fa` | combien par mois? | kõ-BIẼ par mua? | part of: ¿cuánto es la renta al mes? |  |
+| `a39726aaf1` | c'est meublé? | sé mö-BLÉ? | ¿está amueblado? |  |
+| `3051038bb5` | les charges sont comprises? | lé sharzh sõ kõ-PRIZ? | ¿los servicios están incluidos? |  |
+| `a1a41a2b07` | sont comprises? | sõ kõ-PRIZ? | part of: ¿los servicios están incluidos? |  |
+| `15d8289d2a` | les charges |  | example in the note for: ¿los servicios están incluidos? |  |
+| `9679943514` | la caution est de combien? | la ko-SIÕ è dö kõ-BIẼ? | ¿cuánto es el depósito? |  |
+| `918e89f0f2` | de combien? | dö kõ-BIẼ? | part of: ¿cuánto es el depósito? |  |
+| `e23989a729` | quand est-ce que je peux le visiter? | kã ès kö zhö pö lö vi-zi-TÉ? | ¿cuándo puedo verlo? |  |
+| `38c6ac7ffd` | je peux le visiter? | zhö pö lö vi-zi-TÉ? | part of: ¿cuándo puedo verlo? |  |
+| `cf2645a195` | il y a deux chambres | il i a dö shãbr | tiene dos recámaras |  |
+| `1710360bca` | deux chambres | dö shãbr | part of: tiene dos recámaras |  |
+| `8edb5dfeb1` | trois pièces |  | example in the note for: tiene dos recámaras |  |
+| `d75136256a` | il y a beaucoup de bruit | il i a bo-KU dö brüi | hay mucho ruido |  |
+| `29dd7d374d` | beaucoup de bruit | bo-KU dö brüi | part of: hay mucho ruido |  |
+| `981cfe8876` | les animaux sont acceptés? | lé za-ni-MO sõ ak-sèp-TÉ? | ¿aceptan mascotas? |  |
+| `d053b4d9b8` | sont acceptés? | sõ ak-sèp-TÉ? | part of: ¿aceptan mascotas? |  |
+| `9b149d9ae6` | le frigo est tombé en panne | lö fri-GO è tõ-BÉ ã pan | el refri se descompuso |  |
+| `be5dc98763` | tombé en panne | tõ-BÉ ã pan | part of: el refri se descompuso |  |
+| `0e00744134` | j'aimerais que vous le répariez | zhèm-RÈ kö vu lö ré-pa-RIÉ | me gustaría que lo arreglaran |  |
+| `77aaecc641` | que vous le répariez | kö vu lö ré-pa-RIÉ | part of: me gustaría que lo arreglaran |  |
+| `804db4c6fc` | je veux lire le contrat avant de signer | zhö vö lir lö kõ-TRA a-VÃ dö si-ÑÉ | quiero leer el contrato antes de firmar |  |
+| `3dba2ff220` | avant de signer | a-VÃ dö si-ÑÉ | part of: quiero leer el contrato antes de firmar |  |
+| `09ae5af2f5` | bonjour, j'appelle pour l'appartement. il est toujours disponible? | bõ-ZHUR, zha-PÈL pur la-par-tö-MÃ. i lè tu-ZHUR di-spo-NIBL? | conversation: Buenos días, llamo por el departamento. ¿Todavía está disponible? |  |
+| `47220e15ff` | oui, toujours. il y a deux chambres et une salle de bains. | ui, tu-ZHUR. il i a dö shãbr é ün sal dö bẽ. | conversation: Sí, todavía. Tiene dos recámaras y un baño. |  |
+| `a02ae0b445` | huit cents euros. et la caution, c'est un mois de loyer. | üi sã zö-RO. é la ko-SIÕ, sé tẽ mua dö lua-IÉ. | conversation: Ochocientos euros. Y el depósito es un mes de renta. |  |
+| `94aab1ee96` | l'eau, oui. l'électricité et le gaz, non. | lo, ui. lé-lèk-tri-si-TÉ é lö gaz, nõ. | conversation: El agua, sí. La luz y el gas, no. |  |
+| `b6c8993802` | c'est meublé? et les animaux sont acceptés? j'ai un chat. | sé mö-BLÉ? é lé za-ni-MO sõ ak-sèp-TÉ? zhé ẽ sha. | conversation: ¿Está amueblado? ¿Y aceptan mascotas? Tengo un gato. |  |
+| `1061719ed6` | il y a un frigo et une cuisinière. un chat, d'accord, mais pas de chien. | il i a ẽ fri-GO é ün küi-zi-NIÈR. ẽ sha, da-KOR, mè pa dö shiẽ. | conversation: Tiene refri y estufa. Un gato está bien, pero perros no. |  |
+| `9f568e118d` | parfait. la rue est calme? j'ai du mal à dormir quand il y a du bruit. | par-FÈ. la rü è kalm? zhé dü mal a dor-MIR kã til i a dü brüi. | conversation: Perfecto. ¿La calle es tranquila? Me cuesta dormir cuando hay ruido. |  |
+| `09ab8c1b4a` | très calme. vous voulez le visiter? | trè kalm. vu vu-LÉ lö vi-zi-TÉ? | conversation: Muy tranquila. ¿Quiere venir a verlo? |  |
+| `2e586d81d8` | oui. demain après-midi, c'est possible? | ui. dö-MẼ a-prè-mi-DI, sé po-SIBL? | conversation: Sí. ¿Se puede mañana en la tarde? |  |
+| `ae595f1a22` | bien sûr, à cinq heures. je vous envoie l'adresse. | biẽ sür, a sẽ KÖR. zhö vu zã-VUA la-DRÈS. | conversation: Claro, a las cinco. Le mando la dirección. |  |
+
+## Unidad 46 · Trabajo y entrevistas
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `63000754f6` | je cherche du travail | zhö shèrsh dü tra-VAI | busco trabajo |  |
+| `b356b3cdd7` | du travail | dü tra-VAI | part of: busco trabajo |  |
+| `52f2de1f38` | un boulot |  | example in the note for: busco trabajo |  |
+| `126b35dff7` | j'ai un entretien demain | zhé ẽ nã-trö-TIẼ dö-MẼ | tengo una entrevista mañana |  |
+| `335408b6c1` | j'ai de l'expérience dans la vente | zhé dö lèk-spé-RIÃS dã la vãt | tengo experiencia en ventas |  |
+| `0389615253` | dans la vente | dã la vãt | part of: tengo experiencia en ventas |  |
+| `3cd1423888` | j'ai travaillé trois ans dans une banque | zhé tra-va-IÉ trua ZÃ dã zün bãk | trabajé tres años en un banco |  |
+| `a6c3233db2` | dans une banque | dã zün bãk | part of: trabajé tres años en un banco |  |
+| `0dede893dd` | j'apprends vite | zha-PRÃ vit | aprendo rápido |  |
+| `d683072e2e` | quels sont les horaires? | kèl sõ lé zo-RÈR? | ¿cuál es el horario? |  |
+| `69cf410c7f` | les horaires? | lé zo-RÈR? | part of: ¿cuál es el horario? |  |
+| `2e36740705` | quel est le salaire? | kèl è lö sa-LÈR? | ¿cuál es el sueldo? |  |
+| `d903c3a7ff` | le salaire? | lö sa-LÈR? | part of: ¿cuál es el sueldo? |  |
+| `c7b60bdd14` | brut |  | example in the note for: ¿cuál es el sueldo? |  |
+| `391b6629d9` | net |  | example in the note for: ¿cuál es el sueldo? |  |
+| `13928a108a` | je m'entends bien avec les gens | zhö mã-TÃ biẽ a-VÈK lé zhã | me llevo bien con la gente |  |
+| `b829f91fd2` | avec les gens | a-VÈK lé zhã | part of: me llevo bien con la gente |  |
+| `c6c4b09f6a` | je m'entends bien |  | example in the note for: me llevo bien con la gente |  |
+| `b6a97fef65` | quand est-ce que je pourrais commencer? | kã ès kö zhö pu-RÈ ko-mã-SÉ? | ¿cuándo podría empezar? |  |
+| `232ff14816` | je pourrais commencer? | zhö pu-RÈ ko-mã-SÉ? | part of: ¿cuándo podría empezar? |  |
+| `e228ae012d` | j'ai démissionné | zhé dé-mi-sio-NÉ | renuncié |  |
+| `ed9a4bea0c` | on a une réunion à dix heures | õ na ün ré-ü-NIÕ a di ZÖR | tenemos una junta a las diez |  |
+| `cb4db47d19` | à dix heures | a di ZÖR | part of: tenemos una junta a las diez |  |
+| `ee8167f4f7` | je suis responsable d'une équipe | zhö süi rè-spõ-SABL dün é-KIP | estoy a cargo de un equipo |  |
+| `ef4358c15f` | d'une équipe | dün é-KIP | part of: estoy a cargo de un equipo |  |
+| `d2fe37487a` | bonjour. asseyez-vous. parlez-moi de vous. | bõ-ZHUR. a-sè-ié-VU. par-lé-MUA dö vu. | conversation: Buenos días. Siéntese. Cuénteme de usted. |  |
+| `1be48c318e` | merci. j'ai travaillé trois ans dans un hôtel, et j'ai de l'expérience dans la vente. | mèr-SI. zhé tra-va-IÉ trua ZÃ dã zẽ no-TÈL, é zhé dö lèk-spé-RIÃS dã la vãt. | conversation: Gracias. Trabajé tres años en un hotel y tengo experiencia en ventas. |  |
+| `477b85e878` | et pourquoi est-ce que vous voulez travailler avec nous? | é pur-KUA ès kö vu vu-LÉ tra-va-IÉ a-VÈK nu? | conversation: ¿Y por qué quiere trabajar con nosotros? |  |
+| `62f2d27ff1` | parce que je m'entends bien avec les gens, et que j'aime aider. | pars kö zhö mã-TÃ biẽ a-VÈK lé zhã, é kö zhèm è-DÉ. | conversation: Porque me llevo bien con la gente y me gusta ayudar. |  |
+| `6e38a773f9` | très bien. vous parlez anglais? | trè biẽ. vu par-LÉ zã-GLÈ? | conversation: Muy bien. ¿Habla inglés? |  |
+| `3511b6d1b2` | oui, et français. je fais encore des erreurs, mais j'apprends vite. | ui, é frã-SÈ. zhö fè ã-KOR dé zè-RÖR, mè zha-PRÃ vit. | conversation: Sí, y francés. Todavía cometo errores, pero aprendo rápido. |  |
+| `bd3f3581d6` | vous parlez très bien. pourquoi est-ce que vous avez démissionné? | vu par-LÉ trè biẽ. pur-KUA ès kö vu za-VÉ dé-mi-sio-NÉ? | conversation: Habla muy bien. ¿Por qué renunció? |  |
+| `22717b93bd` | parce que j'ai déménagé ici. quels sont les horaires? | pars kö zhé dé-mé-na-ZHÉ i-SI. kèl sõ lé zo-RÈR? | conversation: Porque me mudé aquí. ¿Cuál es el horario? |  |
+| `6229ad6a7a` | de huit heures à seize heures, du lundi au vendredi. un samedi de temps en temps. | dö üit TÖR a sèz ÖR, dü lẽ-DI o vã-drö-DI. ẽ sam-DI dö tã zã tã. | conversation: De ocho a cuatro, de lunes a viernes. Un sábado de vez en cuando. |  |
+| `e7003982c6` | c'est parfait. et quel est le salaire? | sé par-FÈ. é kèl è lö sa-LÈR? | conversation: Está perfecto. ¿Y cuál es el sueldo? |  |
+| `37fdb9a0ca` | deux mille euros par mois, pour commencer. quand est-ce que vous pourriez commencer? | dö mil ö-RO par mua, pur ko-mã-SÉ. kã ès kö vu pu-RIÉ ko-mã-SÉ? | conversation: Dos mil euros al mes, para empezar. ¿Cuándo podría empezar? |  |
+| `a5bf4c5313` | la semaine prochaine, si vous voulez. | la sö-MÈN pro-SHÈN, si vu vu-LÉ. | conversation: La próxima semana, si quiere. |  |
+| `079ec2f1d5` | très bien. on vous appelle demain. | trè biẽ. õ vu za-PÈL dö-MẼ. | conversation: Muy bien. Le llamamos mañana. |  |
+
+## Unidad 47 · Cuando algo está mal
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `8c966bfb47` | j'aimerais parler au responsable | zhèm-RÈ par-LÉ o rè-spõ-SABL | me gustaría hablar con el gerente |  |
+| `dc285cbe14` | parler au responsable | par-LÉ o rè-spõ-SABL | part of: me gustaría hablar con el gerente |  |
+| `8ea97ceb2d` | j'ai une réclamation | zhé ün ré-kla-ma-SIÕ | tengo una queja |  |
+| `a951107645` | une réclamation | ün ré-kla-ma-SIÕ | part of: tengo una queja |  |
+| `046e0e9c3a` | ce n'est pas ce que j'ai commandé | sö nè pa sö kö zhé ko-mã-DÉ | esto no es lo que pedí |  |
+| `9da1151d9d` | ce que j'ai commandé | sö kö zhé ko-mã-DÉ | part of: esto no es lo que pedí |  |
+| `e57ec6b5c5` | ce que |  | example in the note for: esto no es lo que pedí |  |
+| `e753ed7b61` | ce que je veux |  | example in the note for: esto no es lo que pedí |  |
+| `6fbffce8e5` | vous m'avez fait payer trop cher | vu ma-VÉ fè pè-IÉ tro shèr | me cobró de más |  |
+| `e9cb43705b` | payer trop cher | pè-IÉ tro shèr | part of: me cobró de más |  |
+| `c380f3e465` | j'aimerais être remboursée | zhèm-RÈ ètr rã-bur-SÉ | quisiera que me devolvieran el dinero |  |
+| `53c23325b8` | être remboursée | ètr rã-bur-SÉ | part of: quisiera que me devolvieran el dinero |  |
+| `509acf8a81` | j'attends depuis une heure | zha-TÃ dö-PUI zün ÖR | llevo una hora esperando |  |
+| `a0c6e93ebc` | depuis une heure | dö-PUI zün ÖR | part of: llevo una hora esperando |  |
+| `9e4c224581` | il y a eu un malentendu | il i a ü ẽ ma-lã-tã-DÜ | hubo un malentendido |  |
+| `2218bff6dc` | un malentendu | ẽ ma-lã-tã-DÜ | part of: hubo un malentendido |  |
+| `845053cb9b` | vous pouvez me l'échanger? | vu pu-VÉ mö lé-shã-ZHÉ? | ¿me lo puede cambiar? |  |
+| `89fd3cd141` | me l'échanger? | mö lé-shã-ZHÉ? | part of: ¿me lo puede cambiar? |  |
+| `f7ae67b07b` | il est arrivé cassé | i lè ta-ri-VÉ ka-SÉ | llegó roto |  |
+| `61131c2c1c` | cassé | ka-SÉ | part of: llegó roto |  |
+| `95d693c21e` | j'ai le ticket de caisse | zhé lö ti-KÈ dö kès | aquí tengo el ticket |  |
+| `200ddf75d1` | le ticket de caisse | lö ti-KÈ dö kès | part of: aquí tengo el ticket |  |
+| `8dfbee5a43` | comment est-ce qu'on peut régler ça? | ko-MÃ ès kõ pö ré-GLÉ sa? | ¿cómo lo podemos resolver? |  |
+| `d73b9ec74a` | régler ça? | ré-GLÉ sa? | part of: ¿cómo lo podemos resolver? |  |
+| `475fd02b3b` | merci de votre patience | mèr-SI dö votr pa-SIÃS | gracias por su paciencia |  |
+| `98e5f6f9f1` | de votre patience | dö votr pa-SIÃS | part of: gracias por su paciencia |  |
+| `d2915c7cb8` | bonjour, je peux vous aider? | bõ-ZHUR, zhö pö vu zè-DÉ? | conversation: Buenos días, ¿le puedo ayudar? |  |
+| `9843b6a9f3` | bonjour. hier, j'ai acheté ce casque, et il ne marche pas. | bõ-ZHUR. ièr, zhé ash-TÉ sö kask, é il nö marsh pa. | conversation: Buenos días. Ayer compré estos audífonos y no funcionan. |  |
+| `2e59b5513d` | c'est bizarre. vous l'avez chargé? | sé bi-ZAR. vu la-VÉ shar-ZHÉ? | conversation: Qué raro. ¿Los cargó? |  |
+| `d8d8109d3a` | oui, toute la nuit. j'ai le ticket de caisse. | ui, tut la NÜI. zhé lö ti-KÈ dö kès. | conversation: Sí, toda la noche. Tengo el ticket. |  |
+| `5dc81448b0` | voyons... regardez, ce n'est pas le ticket du casque. | vua-IÕ... rö-gar-DÉ, sö nè pa lö ti-KÈ dü kask. | conversation: A ver... mire, este no es el ticket de los audífonos. |  |
+| `3d4eba4cb6` | oh pardon, c'est celui-ci. et je crois que vous m'avez fait payer trop cher. | o par-DÕ, sé sö-lüi-SI. é zhö krua kö vu ma-VÉ fè pè-IÉ tro shèr. | conversation: Ay, perdón, es este. Y creo que me cobró de más. |  |
+| `46893be87a` | vous avez raison, il y a eu une erreur. excusez-nous. | vu za-VÉ rè-ZÕ, il i a ü ün è-RÖR. èk-skü-zé-NU. | conversation: Tiene razón, hubo un error. Una disculpa. |  |
+| `7b728efa06` | ce n'est pas grave. comment est-ce qu'on peut régler ça? | sö nè pa grav. ko-MÃ ès kõ pö ré-GLÉ sa? | conversation: No pasa nada. ¿Cómo lo podemos resolver? |  |
+| `283510526a` | je vous l'échange, ou je vous rembourse. | zhö vu lé-SHÃZH, u zhö vu rã-BURS. | conversation: Se los cambio, o le devuelvo su dinero. |  |
+| `76659ce03f` | je préfère que vous me l'échangiez, s'il vous plaît. | zhö pré-FÈR kö vu mö lé-shã-ZHIÉ, sil vu PLÈ. | conversation: Prefiero que me los cambie, por favor. |  |
+| `e2bce47fa4` | bien sûr. voilà. merci de votre patience. | biẽ sür. vua-LA. mèr-SI dö votr pa-SIÃS. | conversation: Claro. Aquí tiene. Gracias por su paciencia. |  |
+| `07e3615338` | merci à vous. j'espère que celui-ci va marcher! | mèr-SI a vu. zhès-PÈR kö sö-lüi-SI va mar-SHÉ! | conversation: Gracias a usted. ¡Espero que estos sí funcionen! |  |
+
+## Unidad 48 · En el médico
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `6ddd8afe60` | j'ai rendez-vous chez le médecin | zhé rã-dé-VU shè lö méd-SẼ | tengo cita con el médico |  |
+| `8647eec6a8` | chez le médecin | shè lö méd-SẼ | part of: tengo cita con el médico |  |
+| `53cba4ca74` | chez |  | example in the note for: tengo cita con el médico |  |
+| `82e798eeee` | chez moi |  | example in the note for: tengo cita con el médico |  |
+| `d6f6c69f5c` | vous avez mal depuis quand? | vu za-VÉ mal dö-PUI kã? | ¿desde cuándo le duele? |  |
+| `dbb52b7dde` | ça me fait mal depuis hier | sa mö fè mal dö-PUI ièr | me duele desde ayer |  |
+| `a8b723f184` | depuis hier | dö-PUI ièr | part of: me duele desde ayer |  |
+| `8b081dacf8` | j'ai de la toux et de la fièvre | zhé dö la tu é dö la fièvr | tengo tos y fiebre |  |
+| `0cff82fdad` | et de la fièvre | é dö la fièvr | part of: tengo tos y fiebre |  |
+| `d7c5f4e136` | j'ai la tête qui tourne | zhé la tèt ki turn | estoy mareada |  |
+| `78268dcbe5` | je me suis tordu la cheville | zhö mö süi tor-DÜ la shö-VIY | me torcí el tobillo |  |
+| `85003b3e76` | la cheville | la shö-VIY | part of: me torcí el tobillo |  |
+| `14a7749254` | j'ai du mal à respirer | zhé dü mal a rè-spi-RÉ | me cuesta respirar |  |
+| `0d9d7fc41a` | à respirer | a rè-spi-RÉ | part of: me cuesta respirar |  |
+| `d9a7c3e81e` | j'ai du mal à |  | example in the note for: me cuesta respirar |  |
+| `5b7efe54bd` | j'ai du mal à comprendre |  | example in the note for: me cuesta respirar |  |
+| `d932f160b1` | c'est grave? | sé grav? | ¿es grave? |  |
+| `f9e3ebe5d3` | prenez un comprimé toutes les huit heures | prö-NÉ ẽ kõ-pri-MÉ tut lé üit ÖR | tome una pastilla cada ocho horas |  |
+| `44aec01bee` | toutes les huit heures | tut lé üit ÖR | part of: tome una pastilla cada ocho horas |  |
+| `69eab1c6b0` | je prends des antibiotiques | zhö prã dé zã-ti-bio-TIK | estoy tomando antibióticos |  |
+| `c1dbcf521e` | des antibiotiques | dé zã-ti-bio-TIK | part of: estoy tomando antibióticos |  |
+| `b8fc344f0a` | je me sens beaucoup mieux | zhö mö sã bo-KU miö | me siento mucho mejor |  |
+| `66ef533329` | beaucoup mieux | bo-KU miö | part of: me siento mucho mejor |  |
+| `2991e8cae5` | j'ai une assurance santé | zhé ün a-sü-RÃS sã-TÉ | tengo seguro médico |  |
+| `3aba4f3321` | une assurance santé | ün a-sü-RÃS sã-TÉ | part of: tengo seguro médico |  |
+| `db95bd84af` | entrez, je vous en prie. qu'est-ce qui vous arrive? | ã-TRÉ, zhö vu zã pri. kès ki vu za-RIV? | conversation: Pase, por favor. ¿Qué le pasa? |  |
+| `c4a033ff32` | je me sens très mal, docteur. j'ai de la toux et de la fièvre. | zhö mö sã trè mal, dok-TÖR. zhé dö la tu é dö la fièvr. | conversation: Me siento muy mal, doctor. Tengo tos y fiebre. |  |
+| `ee9e8da793` | depuis lundi. et hier, j'avais la tête qui tournait. | dö-PUI lẽ-DI. é ièr, zha-VÈ la tèt ki tur-NÈ. | conversation: Desde el lunes. Y ayer estaba mareada. |  |
+| `e863657245` | vous avez mal à la gorge? ouvrez la bouche, s'il vous plaît. | vu za-VÉ mal a la gorzh? u-VRÉ la bush, sil vu PLÈ. | conversation: ¿Le duele la garganta? Abra la boca, por favor. |  |
+| `ce4867e37b` | oui, et j'ai du mal à dormir. c'est grave? | ui, é zhé dü mal a dor-MIR. sé grav? | conversation: Sí, y me cuesta dormir. ¿Es grave? |  |
+| `a0d60cafc2` | non, c'est une infection. vous êtes allergique à un médicament? | nõ, sé tün ẽ-fèk-SIÕ. vu zèt a-lèr-ZHIK a ẽ mé-di-ka-MÃ? | conversation: No, es una infección. ¿Es alérgico a alguna medicina? |  |
+| `75de521a9c` | non, à rien. | nõ, a riẽ. | conversation: No, a ninguna. |  |
+| `a31aaaf19d` | bien. prenez un comprimé toutes les huit heures, pendant sept jours. | biẽ. prö-NÉ ẽ kõ-pri-MÉ tut lé üit ÖR, pã-DÃ sèt zhur. | conversation: Bien. Tome una pastilla cada ocho horas, por siete días. |  |
+| `f3b6673e14` | je peux aller travailler? | zhö pö a-LÉ tra-va-IÉ? | conversation: ¿Puedo ir a trabajar? |  |
+| `0340bcb5e4` | il vaut mieux que vous vous reposiez deux ou trois jours. et buvez beaucoup d'eau. | il vo miö kö vu vu rö-po-ZIÉ dö u trua zhur. é bü-VÉ bo-KU do. | conversation: Es mejor que descanse dos o tres días. Y tome mucha agua. |  |
+| `ac7b96d7b3` | merci beaucoup. je dois revenir quand? | mèr-SI bo-KU. zhö dua rö-vö-NIR kã? | conversation: Muchas gracias. ¿Cuándo tengo que regresar? |  |
+| `c573a305c8` | si vous n'allez pas mieux dans trois jours, appelez-moi. | si vu na-LÉ pa miö dã trua zhur, a-plé-MUA. | conversation: Si no se siente mejor en tres días, llámeme. |  |
+
+## Unidad 49 · ¿Qué dijo?
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `feed59e209` | il m'a dit oui | il ma di ui | me dijo que sí |  |
+| `5a67bda06b` | il a dit qu'il venait | i la di kil vö-NÈ | dijo que venía |  |
+| `bddb5fc65e` | qu'il venait | kil vö-NÈ | part of: dijo que venía |  |
+| `617f3973ca` | elle m'a demandé si je voulais y aller | èl ma dö-mã-DÉ si zhö vu-LÈ i a-LÉ | ella me preguntó si quería ir |  |
+| `0ba5abbbc0` | si je voulais y aller | si zhö vu-LÈ i a-LÉ | part of: ella me preguntó si quería ir |  |
+| `25e354b0dc` | je lui ai dit la vérité | zhö lüi é di la vé-ri-TÉ | le dije la verdad |  |
+| `b2ccf888f9` | la vérité | la vé-ri-TÉ | part of: le dije la verdad |  |
+| `843da8e914` | lui |  | example in the note for: le dije la verdad |  |
+| `1bb4adf7fa` | on m'a dit que tu t'étais marié | õ ma di kö tü té-TÈ ma-RIÉ | me contaron que te casaste (to a man) |  |
+| `bb6618c767` | tu t'étais marié | tü té-TÈ ma-RIÉ | part of: me contaron que te casaste |  |
+| `ea0177f3c9` | on m'a dit |  | example in the note for: me contaron que te casaste |  |
+| `5e95f4851c` | on m'a dit que tu t'étais mariée | õ ma di kö tü té-TÈ ma-RIÉ | me contaron que te casaste (to a woman) |  |
+| `138d8f432d` | tu t'étais mariée | tü té-TÈ ma-RIÉ | part of: me contaron que te casaste |  |
+| `068801a62a` | qu'est-ce qu'il t'a dit? | kès kil ta di? | ¿qué te dijo? |  |
+| `6aee1180ff` | il m'a demandé de l'attendre | il ma dö-mã-DÉ dö la-TÃDR | me pidió que lo esperara |  |
+| `e7313abf30` | de l'attendre | dö la-TÃDR | part of: me pidió que lo esperara |  |
+| `51ca0abb2c` | demander |  | example in the note for: me pidió que lo esperara |  |
+| `65d25a861c` | d'après elle | da-PRÈ èl | según ella |  |
+| `0c7d466cc6` | ne le dis à personne | nö lö di a pèr-SON | no le digas a nadie |  |
+| `28a80f90d4` | à personne | a pèr-SON | part of: no le digas a nadie |  |
+| `825d5aaabd` | je te le promets | zhö tö lö pro-MÈ | te lo prometo |  |
+| `5efd156e63` | c'est un secret | sé tẽ sö-KRÈ | es un secreto |  |
+| `e8dfef94ea` | tiens-moi au courant | tiẽ-MUA o ku-RÃ | me avisas |  |
+| `bde92435ae` | tu me diras |  | example in the note for: me avisas |  |
+| `7ee211a67a` | tu es au courant? Thomas m'a dit qu'il allait se marier. | tü è o ku-RÃ? to-MA ma di ki la-LÈ sö ma-RIÉ. | conversation: ¿Ya supiste? Thomas me dijo que se va a casar. |  |
+| `57cd07dfe4` | c'est pas vrai! il te l'a dit quand? | sé pa vrè! il tö la di kã? | conversation: ¡No manches! ¿Cuándo te lo dijo? |  |
+| `544db0b2a3` | hier. il m'a demandé de ne le dire à personne. | ièr. il ma dö-mã-DÉ dö nö lö dir a pèr-SON. | conversation: Ayer. Me pidió que no le dijera a nadie. |  |
+| `547067f275` | mais tu es en train de me le dire! | mè tü è zã trẽ dö mö lö dir! | conversation: ¡Pero me lo estás diciendo! |  |
+| `8d54a05e4f` | toi, c'est différent. mais c'est un secret. ne le dis pas à Léa. | tua, sé di-fé-RÃ. mè sé tẽ sö-KRÈ. nö lö di pa a lé-A. | conversation: Contigo es diferente. Pero es un secreto. No le digas a Léa. |  |
+| `1d1a6e107a` | je te le promets. et sa mère, qu'est-ce qu'elle a dit? | zhö tö lö pro-MÈ. é sa mèr, kès kèl a di? | conversation: Te lo prometo. Y su mamá, ¿qué dijo? |  |
+| `067be1a0f4` | elle a dit qu'elle était très contente, mais qu'elle voulait rencontrer la fiancée. | èl a di kèl é-TÈ trè kõ-TÃT, mè kèl vu-LÈ rã-kõ-TRÉ la fi-iã-SÉ. | conversation: Dijo que estaba muy contenta, pero que quería conocer a la novia. |  |
+| `5daa498371` | elle ne la connaît pas? | èl nö la ko-NÈ pa? | conversation: ¿No la conoce? |  |
+| `7f7e2ac834` | non. d'après Thomas, sa mère est toujours occupée. | nõ. da-PRÈ to-MA, sa mèr è tu-ZHUR o-kü-PÉ. | conversation: No. Según Thomas, su mamá siempre está ocupada. |  |
+| `ff9bdb8434` | et le mariage, c'est quand? | é lö ma-RIAZH, sé kã? | conversation: ¿Y cuándo es la boda? |  |
+| `487b95cb44` | en mai. il va nous inviter tous les deux. | ã mè. il va nu zẽ-vi-TÉ tu lé dö. | conversation: En mayo. Nos va a invitar a los dos. |  |
+| `b91044d2c6` | j'ai hâte! si tu as des nouvelles, tiens-moi au courant. | zhé at! si tü a dé nu-VÈL, tiẽ-MUA o ku-RÃ. | conversation: ¡Qué emoción! Si tienes noticias, me avisas. |  |
+
+## Unidad 50 · Hablar de tu fe
+
+| File name | Francés | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `5a4a8b2e9a` | Jésus a changé ma vie | zhé-ZÜ a shã-ZHÉ ma vi | Jesús cambió mi vida |  |
+| `aebb13c8b6` | a changé ma vie | a shã-ZHÉ ma vi | part of: Jesús cambió mi vida |  |
+| `7b896705e8` | avant, je me sentais seule | a-VÃ, zhö mö sã-TÈ söl | antes me sentía sola |  |
+| `c69e9089aa` | je me sentais seule | zhö mö sã-TÈ söl | part of: antes me sentía sola |  |
+| `cc260be2fb` | j'ai confiance en Dieu | zhé kõ-FIÃS ã diö | confío en Dios |  |
+| `2f11d4eb52` | en Dieu | ã diö | part of: confío en Dios |  |
+| `31f4c6e12c` | comment est-ce que je peux prier pour toi? | ko-MÃ ès kö zhö pö pri-IÉ pur tua? | ¿cómo puedo orar por ti? |  |
+| `b2b60fabf4` | prier pour toi? | pri-IÉ pur tua? | part of: ¿cómo puedo orar por ti? |  |
+| `168da3dc7d` | je prie pour ta famille | zhö pri pur ta fa-MIY | estoy orando por tu familia |  |
+| `64864a9f09` | pour ta famille | pur ta fa-MIY | part of: estoy orando por tu familia |  |
+| `0a6be33a52` | que Dieu te donne la paix | kö diö tö don la pè | que Dios te dé paz |  |
+| `dbc9eeef3c` | la paix | la pè | part of: que Dios te dé paz |  |
+| `1d24ae1da9` | Dieu ne m'a jamais abandonnée | diö nö ma zha-MÈ a-bã-do-NÉ | Dios nunca me ha dejado |  |
+| `46a4af37c5` | jamais abandonnée | zha-MÈ a-bã-do-NÉ | part of: Dios nunca me ha dejado |  |
+| `b6ea910c0e` | tu veux venir à l'église avec moi? | tü vö vö-NIR a lé-GLIZ a-VÈK mua? | ¿quieres venir a la iglesia conmigo? |  |
+| `0f6a060146` | avec moi? | a-VÈK mua? | part of: ¿quieres venir a la iglesia conmigo? |  |
+| `958ead669e` | ce verset m'aide beaucoup | sö vèr-SÈ mèd bo-KU | este versículo me ayuda mucho |  |
+| `c9666581b5` | m'aide beaucoup | mèd bo-KU | part of: este versículo me ayuda mucho |  |
+| `a3b49377a0` | Seigneur, nous te remercions | sè-ÑÖR, nu tö rö-mèr-SIÕ | Señor, te damos gracias |  |
+| `1baf23f4d9` | nous te remercions | nu tö rö-mèr-SIÕ | part of: Señor, te damos gracias |  |
+| `3d84b6d9ed` | pardonne-nous | par-don-NU | perdónanos |  |
+| `85d94eaf9f` | pardonne-nous nos offenses |  | example in the note for: perdónanos |  |
+| `e80d54e792` | au nom de Jésus | o nõ dö zhé-ZÜ | en el nombre de Jesús |  |
+| `ea6107ca62` | de Jésus | dö zhé-ZÜ | part of: en el nombre de Jesús |  |
+| `5f53cb46e5` | bonjour, je crois qu'on ne se connaît pas. c'est ta première fois ici? | bõ-ZHUR, zhö krua kõ nö sö ko-NÈ pa. sé ta prö-MIÈR fua i-SI? | conversation: Hola, creo que no nos conocemos. ¿Es tu primera vez aquí? |  |
+| `318f3eefc6` | oui, une amie m'a invitée. j'ai beaucoup aimé la musique. | ui, ün a-MI ma ẽ-vi-TÉ. zhé bo-KU è-MÉ la mü-ZIK. | conversation: Sí, me invitó una amiga. Me gustó mucho la música. |  |
+| `f08b646e3e` | je suis contente que tu sois là. moi, je suis arrivée il y a cinq ans. | zhö süi kõ-TÃT kö tü sua la. mua, zhö süi za-ri-VÉ il i a sẽ KÃ. | conversation: Me alegra que estés aquí. Yo llegué hace cinco años. |  |
+| `919941acd1` | et pourquoi est-ce que tu es venu? | é pur-KUA ès kö tü è vö-NÜ? | conversation: ¿Y por qué viniste? |  |
+| `93287673e4` | avant, je me sentais très seule. un ami a prié pour moi, et Jésus a changé ma vie. | a-VÃ, zhö mö sã-TÈ trè söl. ẽ na-MI a pri-IÉ pur mua, é zhé-ZÜ a shã-ZHÉ ma vi. | conversation: Antes me sentía muy sola. Un amigo oró por mí, y Jesús cambió mi vida. |  |
+| `57d88d9f68` | c'est beau. moi aussi, je crois en Dieu, mais parfois c'est difficile. | sé bo. mua o-SI, zhö krua ã diö, mè par-FUA sé di-fi-SIL. | conversation: Qué bonito. Yo también creo en Dios, pero a veces es difícil. |  |
+| `30f1ff33b7` | oui. mais Dieu ne m'a jamais abandonnée. je peux prier pour toi? | ui. mè diö nö ma zha-MÈ a-bã-do-NÉ. zhö pö pri-IÉ pur tua? | conversation: Sí. Pero Dios nunca me ha dejado. ¿Puedo orar por ti? |  |
+| `efef11261b` | oui, merci. mon père est malade. | ui, mèr-SI. mõ pèr è ma-LAD. | conversation: Sí, gracias. Mi papá está enfermo. |  |
+| `7f3b7b50d0` | Seigneur, nous te prions pour ce père. donne-lui la santé, et donne la paix à sa famille. au nom de Jésus, amen. | sè-ÑÖR, nu tö pri-IÕ pur sö pèr. don-LÜI la sã-TÉ, é don la pè a sa fa-MIY. o nõ dö zhé-ZÜ, a-MÈN. | conversation: Señor, te pedimos por este papá. Dale salud, y dale paz a su familia. En el nombre de Jesús, amén. |  |
+| `c42dfeff27` | amen. merci beaucoup, vraiment. | a-MÈN. mèr-SI bo-KU, vrè-MÃ. | conversation: Amén. Muchas gracias, de verdad. |  |
+| `93e3277d5b` | de rien. tu veux venir manger avec nous? | dö riẽ. tü vö vö-NIR mã-ZHÉ a-VÈK nu? | conversation: De nada. ¿Quieres venir a comer con nosotros? |  |
+| `ad1a39cee2` | avec plaisir. | a-VÈK plè-ZIR. | conversation: Con mucho gusto. |  |
+
 ## The alphabet
 
 | File name | Francés | Guía | Significado | Recorded |
@@ -1007,3 +1504,28 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2ab8df6791` | un homme a dit: "c'est votre portefeuille?" | ẽ om a di: "sé votr port-FÖI?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
 | `4f28a47cd0` | "oui! merci!" a dit Julie. | "ui! mèr-SI!" a di zhü-LI. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Julie. |  |
 | `606df014d2` | finalement, elle était contente. "Dieu merci!" | fi-nal-MÃ, èl é-TÈ kõ-TÃT. "diö mèr-SI!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
+| `3d7bc97e16` | quand j'étais petite, je vivais dans un tout petit village. | kã zhé-TÈ pö-TIT, zhö vi-VÈ dã zẽ tu pö-TI vi-LAZH. | Cuando era niña: Cuando era niña, vivía en un pueblo muy chico. |  |
+| `5f895c79f6` | il n'y avait pas d'électricité, et le soir, mon père nous racontait des histoires. | il ni a-VÈ pa dé-lèk-tri-si-TÉ, é lö suar, mõ pèr nu ra-kõ-TÈ dé zis-TUAR. | Cuando era niña: No había luz, y en la noche mi papá nos contaba historias. |  |
+| `939b27d65c` | mes frères et moi, on marchait une heure pour aller à l'école. | mé frèr é mua, õ mar-SHÈ ün ÖR pur a-LÉ a lé-KOL. | Cuando era niña: Mis hermanos y yo caminábamos una hora para ir a la escuela. |  |
+| `5cda3e41c0` | un jour, il a commencé à pleuvoir, et la rivière est montée très vite. | ẽ zhur, i la ko-mã-SÉ a plö-VUAR, é la ri-VIÈR è mõ-TÉ trè vit. | Cuando era niña: Un día empezó a llover, y el río subió muy rápido. |  |
+| `92b226809e` | on ne pouvait pas rentrer, et un homme nous a ramenés sur son cheval. | õ nö pu-VÈ pa rã-TRÉ, é ẽ nom nu za ram-NÉ sür sõ shö-VAL. | Cuando era niña: No podíamos regresar a la casa, y un hombre nos llevó de vuelta en su caballo. |  |
+| `8ed251e1b0` | aujourd'hui, il y a un pont, mais je me souviens encore de ce cheval. | o-zhur-DÜI, il i a ẽ põ, mè zhö mö su-VIẼ ã-KOR dö sö shö-VAL. | Cuando era niña: Hoy hay un puente, pero todavía me acuerdo de ese caballo. |  |
+| `42b4d5e6ee` | bonjour. il y a deux semaines, j'ai acheté une lampe dans votre magasin. | bõ-ZHUR. il i a dö sö-MÈN, zhé ash-TÉ ün lãp dã votr ma-ga-ZẼ. | Un correo a una tienda: Buenos días. Hace dos semanas compré una lámpara en su tienda. |  |
+| `51b5043d90` | on m'a dit qu'elle arrivait dans trois jours, mais elle est arrivée hier. | õ ma di kèl a-ri-VÈ dã trua zhur, mè èl è ta-ri-VÉ ièr. | Un correo a una tienda: Me dijeron que llegaba en tres días, pero llegó ayer. |  |
+| `6345144e27` | en plus, elle est cassée, et ce n'est pas la couleur que j'ai commandée. | ã plüs, èl è ka-SÉ, é sö nè pa la ku-LÖR kö zhé ko-mã-DÉ. | Un correo a una tienda: Además, está rota, y no es del color que pedí. |  |
+| `506d19caaa` | j'ai appelé deux fois, mais personne ne m'a aidée. | zhé a-PLÉ dö fua, mè pèr-SON nö ma è-DÉ. | Un correo a una tienda: Llamé dos veces, pero nadie me ayudó. |  |
+| `495ae59c0f` | j'aimerais que vous me l'échangiez, ou que vous me remboursiez. | zhèm-RÈ kö vu mö lé-shã-ZHIÉ, u kö vu mö rã-bur-SIÉ. | Un correo a una tienda: Me gustaría que me la cambiaran o que me devolvieran el dinero. |  |
+| `d04d764197` | merci de votre aide. Anne Martin | mèr-SI dö votr èd. an mar-TẼ | Un correo a una tienda: Gracias por su ayuda. Anne Martin |  |
+| `cb8b1b0cfb` | Nicolas était dans le bus quand il a vu un portefeuille par terre. | ni-ko-LA é-TÈ dã lö büs kã ti la vü ẽ port-FÖI par tèr. | La billetera: Nicolas estaba en el autobús cuando vio una billetera en el piso. |  |
+| `cfad824e1b` | il y avait beaucoup d'argent, et la photo d'une famille. | il i a-VÈ bo-KU dar-ZHÃ, é la fo-TO dün fa-MIY. | La billetera: Había mucho dinero y la foto de una familia. |  |
+| `8b686b5716` | un ami lui a dit: si j'étais toi, je ne dirais rien. | ẽ na-MI lüi a di: si zhé-TÈ tua, zhö nö di-RÈ riẽ. | La billetera: Un amigo le dijo: si yo fuera tú, no diría nada. |  |
+| `835b7d7b2a` | mais Nicolas a cherché l'adresse, et il est allé à la maison le soir même. | mè ni-ko-LA a shèr-SHÉ la-DRÈS, é i lè ta-LÉ a la mè-ZÕ lö suar mèm. | La billetera: Pero Nicolas buscó la dirección y fue a la casa esa misma noche. |  |
+| `278063eb97` | une dame a ouvert. quand elle a vu le portefeuille, elle a pleuré. | ün dam a u-VÈR. kã tèl a vü lö port-FÖI, èl a plö-RÉ. | La billetera: Una señora abrió. Cuando vio la billetera, lloró. |  |
+| `8509a4ba81` | c'était l'argent pour l'opération de son fils. | sé-TÈ lar-ZHÃ pur lo-pé-ra-SIÕ dö sõ fis. | La billetera: Era el dinero para la operación de su hijo. |  |
+| `da9a652373` | elle lui a demandé comment le remercier. il a dit: avec un café. | èl lüi a dö-mã-DÉ ko-MÃ lö rö-mèr-SIÉ. i la di: a-VÈK ẽ ka-FÉ. | La billetera: Ella le preguntó cómo darle las gracias. Él dijo: con un café. |  |
+| `a04488f744` | chère Sarah, j'espère que tu vas bien, et ta famille aussi. | shèr sa-RA, zhès-PÈR kö tü va biẽ, é ta fa-MIY o-SI. | Noticias de una amiga: Querida Sarah: espero que estés bien, y tu familia también. |  |
+| `2888ead959` | ma mère est sortie de l'hôpital, Dieu merci. | ma mèr è sor-TI dö lo-pi-TAL, diö mèr-SI. | Noticias de una amiga: Mi mamá ya salió del hospital, gracias a Dios. |  |
+| `65a0d62f9d` | quand elle était malade, j'avais très peur, et je ne pouvais pas dormir. | kã tèl é-TÈ ma-LAD, zha-VÈ trè pör, é zhö nö pu-VÈ pa dor-MIR. | Noticias de una amiga: Cuando estaba enferma, yo tenía mucho miedo y no podía dormir. |  |
+| `ab955ced83` | un soir, j'ai lu un verset: n'aie pas peur, car je suis avec toi. | ẽ suar, zhé lü ẽ vèr-SÈ: né pa pör, kar zhö süi a-VÈK tua. | Noticias de una amiga: Una noche leí un versículo: no tengas miedo, porque yo estoy contigo. |  |
+| `ba4f66fc87` | depuis ce jour, je me sens en paix. je sais que tu as prié pour nous. | dö-PUI sö zhur, zhö mö sã zã pè. zhö sè kö tü a pri-IÉ pur nu. | Noticias de una amiga: Desde ese día me siento en paz. Sé que oraste por nosotros. |  |
+| `93ec510c2c` | j'aimerais que tu viennes à Noël. tu nous manques! | zhèm-RÈ kö tü vièn a no-ÈL. tü nu mãk! | Noticias de una amiga: Me gustaría que vinieras en Navidad. ¡Te extrañamos! |  |
